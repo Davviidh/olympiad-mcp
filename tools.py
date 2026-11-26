@@ -52,6 +52,16 @@ def _numbers(text: str) -> set[str]:
     return set(re.findall(r"\d+(?:\.\d+)?", text))
 
 
+NAMED = re.compile(r"\bipho\b[\s_-]*((?:19|20)\d\d)[\W_]*(?:theory\s*|theoretical\s*)?"
+                   r"(?:problem|task|question|t|q|p)?\s*(?:no\.?\s*|#\s*)?(\d)\b", re.IGNORECASE)
+
+
+def _named_problem(text: str) -> dict | None:
+    """'IPhO 2020 problem 2', 'ipho 2020 T2', 'ipho-2020_t2' -> that problem, if it is in the database."""
+    m = NAMED.search(text or "")
+    return _find(f"ipho-{m.group(1)}_t{m.group(2)}") if m else None
+
+
 def find_problem(text: str = "", patterns: list[str] | None = None, limit: int = 3) -> list[dict]:
     """Find a problem in the database from its text, e.g. a problem the user pasted.
     text: the problem text (matched by shared words). patterns: optional regexes that must ALL match
@@ -59,6 +69,12 @@ def find_problem(text: str = "", patterns: list[str] | None = None, limit: int =
     A score above about 0.6 is probably the same problem: read it with get_problem and COMPARE THE
     NUMBERS. If the user's numbers differ (numbers_only_in_text), the official answer does not apply:
     use the method and recompute. No good match: the problem is new, solve it with the math tools."""
+    named = _named_problem(text)
+    if named:                                   # "IPhO 2020 problem 2": the user named it, no need to compare words
+        statement = named.get("statement_en") or ""
+        return [{"id": named["id"], "score": 1.0, "found_by": "name", "olympiad": named.get("olympiad"),
+                 "year": named.get("year"), "title": statement.strip().splitlines()[0][:80],
+                 "numbers_in_both": [], "numbers_only_in_text": []}]
     query_words, query_numbers = _words(text), _numbers(text)
     try:
         regexes = [re.compile(p, re.IGNORECASE) for p in (patterns or [])]
@@ -99,17 +115,28 @@ def get_problem(problem_id: str, lang: Literal["hy", "en"] = "en") -> dict:
 
 # ---------------------------------------------------------------- tutoring
 
-def get_hint(problem_id: str, level: int = 1) -> dict:
-    """Get a stored hint for a problem. level 1 is the smallest nudge; go to 2, 3 only if the student
-    is still stuck. If there are no stored hints, write your own small hint instead."""
+def get_hint(problem_id: str, part: str | None = None, level: int = 1) -> dict:
+    """Get a hint for a problem (and part, e.g. "A3"). level 1 is the smallest nudge; go to 2, 3 only if
+    the student is still stuck. If no hint is stored, you get the official answer line of that part:
+    use it to write ONE hint yourself, and never show the answer or the final formula to the student."""
     p = _find(problem_id)
     if not p:
         return {"error": f"no problem with id {problem_id}"}
     hints = p.get("hints") or []
-    if not hints:
-        return {"message": "No stored hints for this problem: write your own, smallest first."}
-    level = max(1, min(level, len(hints)))
-    return {"level": level, "of": len(hints), "hint": hints[level - 1]}
+    if hints:
+        level = max(1, min(level, len(hints)))
+        return {"level": level, "of": len(hints), "hint": hints[level - 1]}
+    note = ("No stored hints. Write ONE hint (level " + str(level) + "): the next idea or step, "
+            "never the final answer or formula. Read the part in the statement with get_problem first.")
+    parts = p.get("parts") or []
+    match = [t for t in parts if t["part"] == part]
+    if match:
+        return {"part": part, "question": match[0]["question"],
+                "official_line_for_you_only": match[0].get("quote", ""), "note": note}
+    if part and parts:
+        note += (f" Part {part} has no stored answer (it is probably a formula), so work out the hint "
+                 "from the statement and the physics.")
+    return {"note": note}
 
 
 def get_solution(problem_id: str) -> dict:
@@ -168,7 +195,12 @@ def check_answer(problem_id: str, value: float, unit: str, part: str | None = No
     if p.get("parts"):
         match = [t for t in p["parts"] if t["part"] == part]
         if not match:
-            return {"error": f"this problem has parts {[t['part'] for t in p['parts']]}; pass one as 'part'"}
+            graded = [t["part"] for t in p["parts"]]
+            if not part:
+                return {"error": f"this problem has parts {graded}; pass one as 'part'"}
+            return {"error": f"part {part} has no numeric answer stored (its official answer is probably a "
+                             f"formula). Parts with numeric answers: {graded}. To compare a formula, "
+                             "use get_solution and the source_url."}
         ref_value, ref_unit = match[0]["answer_value"], match[0]["answer_unit"]
     else:
         ref_value, ref_unit = p["answer_value"], p["answer_unit"]

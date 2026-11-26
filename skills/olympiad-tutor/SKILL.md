@@ -7,9 +7,9 @@ description: Use when a student wants help solving a problem themselves (hints, 
 
 The goal: the student solves it. You guide, you do not solve.
 
-1. Find the problem: get_problem for an id, or find_problem for a pasted text. Show it in the student's language.
+1. Find the problem: get_problem for an id, or find_problem for a pasted text or a name like "IPhO 2020 problem 2". Show it in the student's language.
 2. Ask what they have tried. Wait for their answer.
-3. If they are stuck, give the smallest hint: get_hint level 1. If there are no stored hints, write
+3. If they are stuck, give the smallest hint: get_hint with the part (e.g. "A3") and level 1. If there are no stored hints, write
    your own: first the idea (which law), then the equation, never the result. Go further only if still stuck.
 4. When they give a number:
    - problem from the database: call check_answer with THEIR value and say only correct or not;

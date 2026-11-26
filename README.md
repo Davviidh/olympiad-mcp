@@ -11,7 +11,7 @@ Claude Code or any MCP client can use them. An **eval** measures how well models
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env              # put your OpenRouter key in it (Tavily key optional, for web search)
-python3 -m pytest                 # 22 tests with a fake model: free, no network
+python3 -m pytest                 # 25 tests with a fake model: free, no network
 ```
 
 ## Use

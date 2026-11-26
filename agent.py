@@ -10,6 +10,8 @@ import json
 import logging
 import os
 import re
+import select
+import sys
 
 import config
 import tools
@@ -144,12 +146,14 @@ def run_agent(client, question, model=None, tool_names=None, use_skills=True, sy
 
 
 def read_message() -> str:
-    """Read lines until an empty line, so a pasted problem with several lines arrives as ONE message."""
+    """One message, sent when you press Enter. A pasted problem arrives as many lines at once, so every
+    line that is already waiting is read too: the whole paste becomes ONE message."""
     lines = [input("\nyou> ")]
-    if lines[0].strip().lower() in ("q", "quit", "exit"):
-        return lines[0].strip()
-    while lines[-1].strip():
-        lines.append(input("...  "))
+    while select.select([sys.stdin], [], [], 0.1)[0]:     # more pasted lines waiting (checked for 0.1 s)
+        line = sys.stdin.readline()
+        if not line:
+            break
+        lines.append(line.rstrip("\n"))
     return "\n".join(lines).strip()
 
 
@@ -167,8 +171,7 @@ def main():
         print("\n" + run["text"] + f"\n\n[{run['steps']} steps, {run['tool_calls']} tool calls, ${run['cost']:.4f}]")
         return
     messages, total = None, 0.0
-    print("Chat with the physics assistant. Paste or type your message, then press Enter on an empty line "
-          "to send it. Type q to quit.")
+    print("Chat with the physics assistant. Type or paste your message and press Enter. Type q to quit.")
     while True:
         question = read_message()
         if question.lower() in ("q", "quit", "exit"):

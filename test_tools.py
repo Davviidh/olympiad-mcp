@@ -191,3 +191,19 @@ def test_slow_math_is_stopped(monkeypatch):
     assert "took longer" in tools.sympy_solve(["x = 1"], ["x"])["error"]
     assert time.time() - start < 2
 
+
+def test_find_problem_by_name():
+    for text in ["hint for part A3 of IPhO 2020 problem 2", "ipho 2020 T2", "IPhO-2020 task 2", "ipho-2020_t2"]:
+        assert tools.find_problem(text)[0]["id"] == "ipho-2020_t2", text
+    assert tools.find_problem("IPhO 2017 problem 1")[0].get("id") != "ipho-2017_t1"   # not in the database
+
+
+def test_get_hint_without_stored_hints_gives_the_official_line():
+    hint = tools.get_hint("ipho-2020_t2", part="A3")
+    assert hint["official_line_for_you_only"] and "never the final answer" in hint["note"]
+    assert "no stored answer" in tools.get_hint("ipho-2020_t2", part="A1")["note"]
+
+
+def test_check_answer_explains_a_part_without_a_number():
+    assert "probably a formula" in tools.check_answer("ipho-2020_t2", 1.0, "m/s", part="A1")["error"]
+
