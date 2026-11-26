@@ -1,0 +1,8 @@
+mcp==2.3.0
+openai==3.57.0
+pint==0.25.3
+pytest==9.2.0
+tavily-python==0.8.5
+# pin these two after checking your versions with: pip show sympy python-dotenv
+sympy==1.14.0
+python-dotenv==1.2.4

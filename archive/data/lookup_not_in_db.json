@@ -1,0 +1,22 @@
+[
+  {
+    "source": "IPhO 2019 T1 (no numeric answers, so not in problems.json)",
+    "text": "Zero-length springs and slinky coils A zero effective length spring (ZLS) is a spring for which the force is proportional to the spring’s length, F = kL for L > L0 where L0 is the minimal length of the spring as well as its unstretched length. Figure 1 shows the relation between the force F and the spring length L for a ZLS, where the slope of the line is the spring constant k. Figure 1: the relation between the force F and the spring length L A ZLS is useful in seismography and allows very accurate measurement of changes in the gravitational acceleration g. Here, we shall consider a homogenous ZLS, whose weight Mg exceeds kL0. We define a"
+  },
+  {
+    "source": "IPhO 2019 T3 (no numeric answers, so not in problems.json)",
+    "text": "Theory Q3-1 English (Oﬃcial) Thermoacoustic Engine A thermoacoustic engine is a device that converts heat into acoustic power, or sound waves - a form of mechanical work. Like many other heat machines, it can be operated in reverse to become a refrigerator, using sound to pump heat from a cold to a hot reservoir. The high operating frequencies reduce heat conduction and eliminate the need for any working chamber conﬁnement. Unlike many other engine types, the thermoacoustic engine has no moving parts except the working ﬂuid itself. The eﬃciencies of thermoacoustic machines are typically lower than other engine types, but they have advantages in set up and maintenance costs. This creates opportunities for renewable energy applica- tions, such as solar-thermal"
+  },
+  {
+    "source": "IPhO 2020 T1 (no numeric answers, so not in problems.json)",
+    "text": "Problem mix (10 points) Part A. Cubic oscillations (2.5 points) A.1 A narrow straight channel passes through the center of a fixed cube with a side a. The cube is uniformly charged, the charge density is ρ. The distance from the cube center to the point of intersection of the channel and a face is L. In the channel there is a particle of a mass m and a charge q. Find the period of small oscillations of the particle near the center. The gravitational interaction of the particle and the cube can be neglected. The cube and the particle are oppositely charged. 2.5pt Part B. Suspension in magnetic field (3 points) B.1 A current I flows through a loop"
+  },
+  {
+    "source": "IPhO 2021 T1 (no numeric answers, so not in problems.json)",
+    "text": "Planetary Physics (10 points) This problem consists of two independent problems related to the interior of planets. The effects of the surface curvature of the planets can be neglected. You might need to use the formula (1 + x)ε ≈1 + εx, when |x| ≪1. (1) Part A. Mid-ocean ridge (5.0 points) Consider a large vessel of water that is situated in a uniform gravitational field with free-fall acceleration g. Two vertical rectangular plates parallel to each other are fitted into the vessel so that the vertical edges of the plates are in a tight gap-less contact with the vertical walls of the vessel. Length h of each plate is immersed in water (Fig. 1). The width of the plates"
+  },
+  {
+    "source": "IPhO 2021 T2 (no numeric answers, so not in problems.json)",
+    "text": "Electrostatic lens (10 points) Consider a uniformly charged metallic ring of radius R and total charge q. The ring is a hollow toroid of thickness 2a ≪R. This thickness can be neglected in parts A, B, C, and E. The x y plane coincides with the plane of the ring, while the z-axis is perpendicular to it, as shown in Figure 1. In parts A and B you might need to use the formula (Taylor expansion) (1 + x)ε ≈1 + εx + 1 2ε(ε −1)x2, when |x| ≪1. Figure 1. A charged ring of radius R. Part A. Electrostatic potential on the axis of the ring (1 point) A.1 Calculate the electrostatic potential Φ(z) along the axis of the"
+  }
+]

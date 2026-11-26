@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "ipho-2007_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2007,
+    "grade": 12,
+    "topic": "modern",
+    "difficulty": 4,
+    "statement_en": "In physics, whenever we have an equality relation, both sides of the equation should\nbe of the same type i.e. they must have the same dimensions. For example you cannot\nhave a situation where the quantity on the right-hand side of the equation represents\na length and the quantity on the left-hand side represents a time interval. Using this\nfact, sometimes one can nearly deduce the form of a physical relation without solving\nthe problem analytically. For example if we were asked to find the time it takes for\nan object to fall from a height of h under the influence of a constant gravitational\nacceleration g, we could argue that one only needs to build a quantity representing a\ntime interval, using the quantities g and h and the only possible way of doing this is\nT = a (h/g)1/2. Notice that this solution includes an as yet undetermined coeﬀicient\na which is dimensionless and thus cannot be determined, using this method. This\ncoeﬀicient can be a number such as 1, 1/2,\n√\n3, π, or any other real number. This\nmethod of deducing physical relations is called dimensional analysis. In dimensional\nanalysis the dimensionless coeﬀicients are not important and we do not need to write\nthem. Fortunately in most physical problems these coeﬀicients are of the order of 1 and\neliminating them does not change the order of magnitude of the physical quantities.\nTherefore, by applying the dimensional analysis to the above problem, one obtains\nT = (h/g)1/2.\nGenerally, the dimensions of a physical quantity are written in terms of the dimensions\nof four fundamental quantities: M (mass), L (length), T (time), and K (temperature).\nThe dimensions of an arbitrary quantity, x is denoted by [x].\nAs an example, to\nexpress the dimensions of velocity v, kinetic energy Ek, and heat capacity CV we\nwrite: [v] = LT −1, [Ek] = ML2T −2, [CV ] = ML2T −2K−1.\n1\nFundamental Constants and Dimensional Analysis\n1.1\nFind the dimensions of the fundamental constants, i.e. the Planck’s constant,\nh, the speed of light, c, the universal constant of gravitation, G, and the Boltzmann\nconstant, kB, in terms of the dimensions of length, mass, time, and temperature. 0.8\nThe Stefan-Boltzmann law states that the black body emissive power which is the\ntotal energy radiated per unit surface area of a black body in unit time is equal to σθ4\nwhere σ is the Stefan-Boltzmann’s constant and θ is the absolute temperature of the\nblack body.\n1.2\nDetermine the dimensions of the Stefan-Boltzmann’s constant in terms of the\ndimensions of length, mass, time, and temperature.\n0.5\nThe Stefan-Boltzmann’s constant is not a fundamental constant and one can write it\nin terms of fundamental constants i.e. one can write σ = a hαcβGγkδ\nB. In this relation\na is a dimensionless parameter of the order of 1. As mentioned before, the exact value\nof a is not significant from our viewpoint, so we will set it equal to 1.\n1.3\nFind α, β, γ, and δ using dimensional analysis.\n1.0\n2\nPhysics of Black Holes\nIn this part of the problem, we would like to find out some properties of black holes\nusing dimensional analysis. According to a certain theorem in physics known as the no\nhair theorem, all the characteristics of the black hole which we are considering in this\nproblem depend only on the mass of the black hole. One characteristic of a black hole\nis the area of its event horizon. Roughly speaking, the event horizon is the boundary\nof the black hole. Inside this boundary, the gravity is so strong that even light cannot\nemerge from the region enclosed by the boundary.\nWe would like to find a relation between the mass of a black hole, m, and the area of\nits event horizon, A. This area depends on the mass of the black hole, the speed of\nlight, and the universal constant of gravitation. As in 1.3 we shall write A = Gαcβmγ.\n2.1\nUse dimensional analysis to find α, β, and γ.\n0.8\nFrom the result of 2.1 it becomes clear that the area of the event horizon of a black\nhole increases with its mass. From a classical point of view, nothing comes out of a\nblack hole and therefore in all physical processes the area of the event horizon can only\n\nincrease. In analogy with the second law of thermodynamics, Bekenstein proposed to\nassign entropy, S, to a black hole, proportional to the area of its event horizon i.e.\nS = ηA. This conjecture has been made more plausible using other arguments.\n2.2\nUse the thermodynamic definition of entropy dS = dQ/θ to find the dimensions\nof entropy.\ndQ is the exchanged heat and θ is the absolute temperature of the system.\n0.2\n2.3\nAs in 1.3, express the dimensioned constant η as a function of the fundamental\nconstants h, c, G, and kB.\n1.1\nDo not use dimensional analysis for the rest of problem, but you may use the results\nyou have obtained in previous sections.\n3\nHawking Radiation\nWith a semi-quantum mechanical approach, Hawking argued that contrary to the\nclassical point of view, black holes emit radiation similar to the radiation of a black\nbody at a temperature which is called the Hawking temperature.\n3.1\nUse E = mc2, which gives the energy of the black hole in terms of its mass, and\nthe laws of thermodynamics to express the Hawking temperature θH of a black hole\nin terms of its mass and the fundamental constants. Assume that the black hole does\nno work on its surroundings.\n0.8\n3.2\nThe mass of an isolated black hole will thus change because of the Hawking\nradiation. Use Stefan-Boltzmann’s law to find the dependence of this rate of change\non the Hawking temperature of the black hole, θH and express it in terms of mass of\nthe black hole and the fundamental constants.\n0.7\n3.3\nFind the time t∗, that it takes an isolated black hole of mass m to evaporate\ncompletely i.e. to lose all its mass.\n1.1\nFrom the viewpoint of thermodynamics, black holes exhibit certain exotic behaviors.\nFor example the heat capacity of a black hole is negative.\n3.4\nFind the heat capacity of a black hole of mass m.\n0.6\n4\nBlack Holes and the Cosmic Background Radiation\nConsider a black hole exposed to the cosmic background radiation. The cosmic back-\nground radiation is a black body radiation with a temperature θB which fills the entire\nuniverse. An object with a total area A will thus receive an energy equal to σθ4\nB × A\nper unit time. A black hole, therefore, loses energy through Hawking radiation and\ngains energy from the cosmic background radiation.\n4.1\nFind the rate of change of a black hole’s mass, in terms of the mass of the\nblack hole, the temperature of the cosmic background radiation, and the fundamental\nconstants.\n0.8\n4.2\nAt a certain mass, m∗, this rate of change will vanish. Find m∗and express it in\nterms of θB and the fundamental constants.\n0.4\n4.3\nUse your answer to 4.2 to substitute for θB in your answer to part 4.1 and express\nthe rate of change of the mass of a black hole in terms of m, m∗, and the fundamental\nconstants.\n0.2\n4.4\nFind the Hawking temperature of a black hole at thermal equilibrium with cosmic\nbackground radiation.\n0.4\n4.5\nIs the equilibrium stable or unstable? Why? (Express your answer mathemati-\ncally)\n0.6",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2007_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "3.3",
+        "question": "Find the evaporation time t* of a black hole of mass m",
+        "answer_value": 16,
+        "answer_unit": "s (in terms of constants and m^3)",
+        "quote": "t∗= 16G2"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2007_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2007,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "In this problem we deal with a simplified model of accelerometers designed to activate\nthe safety air bags of automobiles during a collision. We would like to build an elec-\ntromechanical system in such a way that when the acceleration exceeds a certain limit,\none of the electrical parameters of the system such as the voltage at a certain point of\nthe circuit will exceed a threshold and the air bag will be activated as a result.\nNote: Ignore gravity in this problem.\n1\nConsider a capacitor with parallel plates as in Figure 1. The area of each plate\nin the capacitor is A and the distance between the two plates is d.\nThe distance\nbetween the two plates is much smaller than the dimensions of the plates. One of\nthese plates is in contact with a wall through a spring with a spring constant k, and\nthe other plate is fixed. When the distance between the plates is d the spring is neither\ncompressed nor stretched, in other words no force is exerted on the spring in this state.\nAssume that the permittivity of the air between the plates is that of free vacuum ε0.\nThe capacitance corresponding to this distance between the plates of the capacitor is\nC0 = ε0A/d. We put charges +Q and −Q on the plates and let the system achieve\nmechanical equilibrium.\nFigure 1\n1.1\nCalculate the electrical force, FE, exerted by the plates on each other.\n0.8\n1.2\nLet x be the displacement of the plate connected to the spring. Find x.\n0.6\n1.3\nIn this state, what is the electrical potential difference V between the plates of\nthe capacitor in terms of Q, A, d, k?\n0.4\n1.4\nLet C be the capacitance of the capacitor, defined as the ratio of charge to\npotential difference. Find C/C0 as a function of Q, A, d and k.\n0.3\n1.5\nWhat is the total energy, U, stored in the system in terms of Q, A, d and k? 0.6\nFigure 2, shows a mass M which is attached to a conducting plate with negligible\nmass and also to two springs having identical spring constants k.\nThe conducting\nplate can move back and forth in the space between two fixed conducting plates. All\nthese plates are similar and have the same area A. Thus these three plates constitute\ntwo capacitors. As shown in Figure 2, the fixed plates are connected to the given\npotentials V and −V , and the middle plate is connected through a two-state switch to\nthe ground. The wire connected to the movable plate does not disturb the motion of\nthe plate and the three plates will always remain parallel. When the whole complex\nis not being accelerated, the distance from each fixed plate to the movable plate is d\nwhich is much smaller than the dimensions of the plates. The thickness of the movable\nplate can be ignored.\n\nFigure 2\nThe switch can be in either one of the two states α and β. Assume that the capacitor\ncomplex is being accelerated along with the automobile, and the acceleration is con-\nstant. Assume that during this constant acceleration the spring does not oscillate and\nall components of this complex capacitor are in their equilibrium positions, i.e. they\ndo not move with respect to each other, and hence with respect to the automobile.\nDue to the acceleration, the movable plate will be displaced a certain amount x from\nthe middle of the two fixed plates.\n2\nConsider the case where the switch is in state α i.e. the movable plate is connected\nto the ground through a wire, then\n2.1\nFind the charge on each capacitor as a function of x.\n0.4\n2.2\nFind the net electrical force on the movable plate, FE, as a function of x.\n0.4\n2.3\nAssume d >> x and terms of order x2 can be ignored compared to terms of order\nd2. Simplify the answer to the previous part.\n0.2\n2.4\nWrite the total force on the movable plate (the sum of the electrical and the\nspring forces) as −keffx and give the form of keff.\n0.7\n2.5\nExpress the constant acceleration a as a function of x.\n0.4\n3\nNow assume that the switch is in state β i.e. the movable plate is connected to the\nground through a capacitor, the capacitance of which is CS (there is no initial charge\non the capacitors). If the movable plate is displaced by an amount x from its central\nposition,\n3.1\nFind VS the electrical potential difference across the capacitor CS as a function\nof x.\n1.5\n3.2\nAgain assume that d >> x and ignore terms of order x2 compared to terms of\norder d2. Simplify your answer to the previous part.\n0.2\n4\nWe would like to adjust the parameters in the problem such that the air bag will\nnot be activated in normal braking but opens fast enough during a collision to prevent\nthe driver’s head from colliding with the windshield or the steering wheel. As you have\nseen in Part 2, the force exerted on the movable plate by the springs and the electrical\ncharges can be represented as that of a spring with an effective spring constant keff.\nThe whole capacitor complex is similar to a mass and spring system of mass M and\nspring constant keff under the influence of a constant acceleration a, which in this\nproblem is the acceleration of the automobile.\nNote: In this part of the problem, the assumption that the mass and spring are in equi-\nlibrium under a constant acceleration and hence are fixed relative to the automobile,\nno longer holds.\n\nIgnore friction and consider the following numerical values for the parameters of the\nproblem:\nd = 1.0 cm, A = 2.5 × 10−2 m2, k = 4.2 × 103 N/m, ε0 = 8.85 × 10−12 C2/Nm2,\nV = 12 V, M = 0.15 kg.\n4.1\nUsing this data, find the ratio of the electrical force you calculated in section 2.3\nto the force of the springs and show that one can ignore the electrical forces compared\nto the spring forces.\n0.6\nAlthough we did not calculate the electrical forces for the case when the switch is in\nthe state β, it can be shown that in this situation, quite similarly, the electrical forces\nare as small and can be ignored.\n4.2\nIf the automobile while traveling with a constant velocity, suddenly brakes with\na constant acceleration a, what is the maximum displacement of the movable plate?\nGive your answer in parameter.\n0.6\nAssume that the switch is in state β and the system has been designed such that\nwhen the electrical voltage across the capacitor reaches VS = 0.15 V, the air bag is\nactivated. We would like the air bag not to be activated during normal braking when\nthe automobile’s acceleration is less than the acceleration of gravity g = 9.8 m/s2, but\nbe activated otherwise.\n4.3\nHow much should CS be for this purpose?\n0.6\nWe would like to find out if the air bag will be activated fast enough to prevent the\ndriver’s head from hitting the windshield or the steering wheel. Assume that as a\nresult of collision, the automobile experiences a deceleration equal to g but the driver’s\nhead keeps moving at a constant speed.\n4.4\nBy estimating the distance between the driver’s head and the steering wheel, find\nthe time t1 it takes before the driver’s head hits the steering wheel.\n0.8\n4.5\nFind the time t2 before the air bag is activated and compare it to t1. Is the air\nbag activated in time? Assume that airbag opens instantaneously.\n0.9",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2007_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "4.1",
+        "question": "Find ratio of electrical to spring force",
+        "answer_value": 6.7e-09,
+        "answer_unit": "",
+        "quote": "6.7"
+      },
+      {
+        "part": "4.5",
+        "question": "Find time before air bag activation",
+        "answer_value": 0.013,
+        "answer_unit": "s",
+        "quote": "013",
+        "answer_in_statement": true
+      }
+    ]
+  },
+  {
+    "id": "ipho-2008_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2008,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "WATER-POWERED RICE-POUNDING MORTAR\nA. Introduction\nRice is the main staple food of most people in Vietnam. To make white rice from\npaddy rice, one needs separate of the husk (a process called \"hulling\") and separate the\nbran layer (\"milling\"). The hilly parts of northern Vietnam are abundant with water\nstreams, and people living there use water-powered rice-pounding mortar for bran layer\nseparation. Figure 1 shows one of such mortars., Figure 2 shows how it works.\nB. Design and operation\n1. Design.\nThe rice-pounding mortar shown in Figure 1 has the following parts:\nThe mortar, basically a wooden container for rice.\nThe lever, which is a tree trunk with one larger end and one smaller end.\nIt can\nrotate around a horizontal axis. A pestle is attached perpendicularly to the lever at\nthe smaller end. The length of the pestle is such that it touches the rice in the mortar\nwhen the lever lies horizontally. The larger end of the lever is carved hollow to form a\nbucket. The shape of the bucket is crucial for the mortar’s operation.\n2. Modes of operation\nThe mortar has two modes.\nWorking mode. In this mode, the mortar goes through an operation cycle illustrated\nin Figure 2.\nThe rice-pounding function comes from the work that is transferred from the pestle to\nthe rice during stage f) of Figure 2. If, for some reason, the pestle never touches the\nrice, we say that the mortar is not working.\nRest mode with the lever lifted up. During stage c) of the operation cycle (Figure 2),\nas the tilt angle α increases, the amount of water in the bucket decreases. At one\nparticular moment in time, the amount of water is just enough to counterbalance the\nweight of the lever. Denote the tilting angle at this instant by β. If the lever is kept\nat angle β and the initial angular velocity is zero, then the lever will remain at this\nposition forever. This is the rest mode with the lever lifted up. The stability of this\nposition depends on the flow rate of water into the bucket, Φ. If Φ exceeds some value\nΦ2, then this rest mode is stable, and the mortar cannot be in the working mode.\nIn other words, Φ2 is the minimal flow rate for the mortar not to work.\nFigure 1\nA water-powered rice-pounding mortar\n\nOPERATION CYCLE OF A WATER-POWERED RICE-POUNDING MORTAR\nFigure 2\na) At the beginning there is no water in the bucket, the pestle rests on the mortar.\nWater flows into the bucket with a small rate, but for some time the lever remains in\nthe horizontal position.\nb) At some moment the amount of water is enough to lift the lever up. Due to the tilt,\nwater rushes to the farther side of the bucket, tilting the lever more quickly. Water\nstarts to flow out at α = α1.\nc) As the angle α increases, water starts to flow out. At some particular tilt angle,\nα = β, the total torque is zero.\nd) α continues increasing, water continues to flow out until no water remains in the\nbucket.\ne) α keeps increasing because of inertia. Due to the shape of the bucket, water falls\ninto the bucket but immediately flows out. The inertial motion of the lever continues\nuntil α reaches the maximal value α0.\nf) With no water in the bucket, the weight of the lever pulls it back to the initial\nhorizontal position. The pestle gives the mortar (with rice inside) a pound and a new\ncycle begins.\n\nC. The problem\nConsider a water-powered rice-pounding mortar with the following parameters (Figure\n3)\nThe mass of the lever (including the pestle but without water) is M = 30 kg,\nThe center of mass of the lever is G.. The lever rotates around the axis T (projected\nonto the point T on the figure).\nThe moment of inertia of the lever around T is I = 12 kg · m2.\nWhen there is water in the bucket, the mass of water is denoted as m, the center of\nmass of the water body is denoted as N.\nThe tilt angle of the lever with respect to the horizontal axis is α.\nThe main length measurements of the mortar and the bucket are as in Figure 3.\nNeglect friction at the rotation axis and the force due to water falling onto the bucket.\nIn this problem, we make an approximation that the water surface is always horizontal.\nFigure 3\nDesign and dimensions of the rice-pounding mortar\n1. The structure of the mortar\nAt the beginning, the bucket is empty, and the lever lies horizontally. Then water flows\ninto the bucket until the lever starts rotating. The amount of water in the bucket at\nthis moment is m = 1.0 kg.\n1.1. Determine the distance from the center of mass G of the lever to the rotation axis\nT. It is known that GT is horizontal when the bucket is empty.\n1.2. Water starts flowing out of the bucket when the angle between the lever and the\nhorizontal axis reaches α1. The bucket is completely empty when this angle is α2.\nDetermine α1 and α2.\n1.3. Let µ(α) be the total torque (relative to the axis T) which comes from the weight\nof the lever and the water in the bucket. µ(α) is zero when α = β. Determine β and\nthe mass m1 of water in the bucket at this instant.\n2. Parameters of the working mode\nLet water flow into the bucket with a flow rate Φ which is constant and small. The\namount of water flowing into the bucket when the lever is in motion is negligible. In\nthis part, neglect the change of the moment of inertia during the working cycle.\n2.1. Sketch a graph of the torque µ as a function of the angle α, µ(α), during one\noperation cycle. Write down explicitly the values of µ(α) at angle α1, α2, and α = 0.\n2.2. From the graph found in section 2.1., discuss and give the geometric interpretation\nof the value of the total energy Wtotal produced by µ(α) and the work Wpounding that\nis transferred from the pestle to the rice.\n2.3. From the graph representing µ versus α, estimate α0 and Wpounding (assume the\nkinetic energy of water flowing into the bucket and out of the bucket is negligible.)\nYou may replace curve lines by zigzag lines, if it simplifies the calculation.\n\n3. The rest mode\nLet water flow into the bucket with a constant rate Φ, but one cannot neglect the\namount of water flowing into the bucket during the motion of the lever.\n3.1. Assuming the bucket is always overflown with water,\n3.1.1. Sketch a graph of the torque µ as a function of the angle α in the vicinity of\nα = β. To which kind of equilibrium does the position α = β of the lever belong?\n3.1.2. Find the analytic form of the torque µ(α) as a function of ∆α when α = β +∆α,\nand ∆α is small.\n3.1.3. Write down the equation of motion of the lever, which moves with zero initial\nvelocity from the position α = β + ∆α (∆α is small). Show that the motion is, with\ngood accuracy, harmonic oscillation. Compute the period τ.\n3.2. At a given Φ, the bucket is overflown with water at all times only if the lever moves\nsuﬀiciently slowly. There is an upper limit on the amplitude of harmonic oscillation,\nwhich depends on Φ. Determine the minimal value Φ1 of Φ (in kg/s) so that the lever\ncan make a harmonic oscillator motion with amplitude 1o.\n3.3. Assume that Φ is suﬀiciently large so that during the free motion of the lever when\nthe tilting angle decreases from α2 to α1 the bucket is always overflown with water.\nHowever, if Φ is too large the mortar cannot operate. Assuming that the motion of\nthe lever is that of a harmonic oscillator, estimate the minimal flow rate Φ2 for the\nrice-pounding mortar to not work.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2008_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1.1",
+        "question": "Distance from center of mass G to rotation axis T",
+        "answer_value": 0.016,
+        "answer_unit": "m",
+        "quote": "Answer: TG = 0.016 m."
+      },
+      {
+        "part": "1.2",
+        "question": "Angle α1 when water starts flowing out",
+        "answer_value": 20.6,
+        "answer_unit": "deg",
+        "quote": "we find α1 = 20.6o."
+      },
+      {
+        "part": "1.3 (β)",
+        "question": "Tilt angle β when total torque is zero",
+        "answer_value": 23.6,
+        "answer_unit": "deg",
+        "quote": "Answer: m = 0.61 kg and β = 23.6o."
+      },
+      {
+        "part": "1.3 (m1)",
+        "question": "Mass m1 of water in bucket at angle β",
+        "answer_value": 0.61,
+        "answer_unit": "kg",
+        "quote": "Answer: m = 0.61 kg and β = 23.6o."
+      },
+      {
+        "part": "2.1 (µ(0))",
+        "question": "Torque µ at angle α=0",
+        "answer_value": -4.624,
+        "answer_unit": "N*m",
+        "quote": "equal to gM × TG = 30 × 9.81 × 0.01571 = 4.624 N · m. Our convention will be that"
+      },
+      {
+        "part": "2.1 (µ(α1))",
+        "question": "Torque µ at angle α1",
+        "answer_value": 2.7,
+        "answer_unit": "N*m",
+        "quote": "Therefore µmax = 2.7 N · m."
+      },
+      {
+        "part": "2.3 (α0)",
+        "question": "Maximum tilt angle α0 during operation",
+        "answer_value": 34.7,
+        "answer_unit": "deg",
+        "quote": "which implies α0 = 34.7o. From this we find"
+      },
+      {
+        "part": "2.3 (Wpounding)",
+        "question": "Work Wpounding transferred to rice",
+        "answer_value": 2.6,
+        "answer_unit": "J",
+        "quote": "Thus we find Wpounding ≈2.6 J."
+      },
+      {
+        "part": "3.1.3",
+        "question": "Period τ of harmonic oscillation",
+        "answer_value": 3.2,
+        "answer_unit": "s",
+        "quote": "answer is therefore τ = 3.2 s.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "3.2",
+        "question": "Minimal flow rate Φ1 for harmonic oscillation amplitude 1°",
+        "answer_value": 0.23,
+        "answer_unit": "kg/s",
+        "quote": "So Φ1 = 0.23 kg/s.",
+        "answer_in_statement": true
+      }
+    ]
+  },
+  {
+    "id": "ipho-2008_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2008,
+    "grade": 12,
+    "topic": "optics",
+    "difficulty": 4,
+    "statement_en": "CHERENKOV LIGHT AND RING IMAGING COUNTER\nLight propagates in vacuum with the speed c. There is no particle which moves with\na speed higher than c. However, it is possible that in a transparent medium a particle\nmoves with a speed v higher than the speed of the light in the same medium c\nn, where\nn is the refraction index of the medium. Experiment (Cherenkov, 1934) and theory\n(Tamm and Frank, 1937) showed that a charged particle, moving with a speed v in\na transparent medium with refractive index n such that v > c\nn, radiates light, called\nCherenkov light, in directions forming with the trajectory an angle\nθ = arccos 1\nβn\n(1)\nwhere β = v\nc.\n1. To establish this fact, consider a particle moving at constant velocity v > c\nn on a\nstraight line. It passes A at time 0 and B at time t1. As the problem is symmetric\nwith respect to rotations around AB, it is suﬀicient to consider light rays in a plane\ncontaining AB.\nAt any point C between A and B, the particle emits a spherical light wave, which\npropagates with velocity c\nn. We define the wave front at a given time t as the envelope\nof all these spheres at this time.\n1.1.\nDetermine the wave front at time t1 and draw its intersection with a plane\ncontaining the trajectory of the particle.\n1.2. Express the angle φ between this intersection and the trajectory of the particle in\nterms of n and β.\n2. Let us consider a beam of particles moving with velocity v > c\nn, such that the angle\nθ is small, along a straight line IS. The beam crosses a concave spherical mirror of focal\nlength f and center C, at point S. SC makes with SI a small angle α (see the figure in\nthe Answer Sheet). The particle beam creates a ring image in the focal plane of the\nmirror. Explain why with the help of a sketch illustrating this fact. Give the position\nof the center O and the radius r of the ring image.\nThis set up is used in ring imaging Cherenkov counters (RICH) and the medium which\nthe particle traverses is called the radiator.\nNote: in all questions of the present problem, terms of second order and higher in α\nand θ will be neglected.\n3. A beam of particles of known momentum p = 10.0 GeV/c consists of three types\nof particles: protons, kaons and pions, with rest mass Mp = 0.94 GeV/c2, Mκ =\n0.50 GeV/c2 and Mπ = 0.14 GeV/c2, respectively. Remember that pc and Mc2 have\nthe dimension of an energy, and 1 eV is the energy acquired by an electron after being\naccelerated by a voltage 1 V, and 1 GeV = 109 eV, 1 MeV = 106 eV.\nThe particle beam traverses an air medium (the radiator) under the pressure P. The\nrefraction index of air depends on the air pressure P according to the relation n =\n1 + aP where a = 2.7 × 10−4 atm−1.\n\n3.1. Calculate for each of the three particle types the minimal value Pmin of the air\npressure such that they emit Cherenkov light.\n3.2. Calculate the pressure P1/2 such that the ring image of kaons has a radius equal\nto one half of that corresponding to pions. Calculate the values of θκ and θπ in this\ncase.\nIs it possible to observe the ring image of protons under this pressure?\n4. Assume now that the beam is not perfectly monochromatic: the particles momenta\nare distributed over an interval centered at 10 GeV/c having a half width at half\nheight ∆p. This makes the ring image broaden, correspondingly θ distribution has a\nhalf width at half height ∆θ. The pressure of the radiator is P1/2 determined in 3.2.\n4.1. Calculate ∆θκ\n∆p and ∆θπ\n∆p , the values taken by ∆θ\n∆p in the pions and kaons cases.\n4.2. When the separation between the two ring images, θπ −θκ, is greater than 10\ntimes the half-width sum ∆θ = ∆θκ + ∆θπ, that is θπ −θκ > 10 ∆θ, it is possible to\ndistinguish well the two ring images. Calculate the maximal value of ∆p such that the\ntwo ring images can still be well distinguished.\n5. Cherenkov first discovered the effect bearing his name when he was observing a\nbottle of water located near a radioactive source. He saw that the water in the bottle\nemitted light.\n5.1. Find out the minimal kinetic energy Tmin of a particle with a rest mass M moving\nin water, such that it emits Cherenkov light.\nThe index of refraction of water is\nn = 1.33.\n5.2. The radioactive source used by Cherenkov emits either α particles (i.e. helium\nnuclei) having a rest mass Mα = 3.8 GeV/c2 or β particles (i.e. electrons) having a\nrest mass Me = 0.51 MeV/c2. Calculate the numerical values of Tmin for α particles\nand β particles.\nKnowing that the kinetic energy of particles emitted by radioactive sources never\nexceeds a few MeV, find out which particles give rise to the radiation observed by\nCherenkov.\n6. In the previous sections of the problem, the dependence of the Cherenkov effect on\nwavelength λ has been ignored. We now take into account the fact that the Cherenkov\nradiation of a particle has a broad continuous spectrum including the visible range\n(wavelengths from 0.4 µm to 0.8 µm). We know also that the index of refraction n of\nthe radiator decreases linearly by 2% of n −1 when λ increases over this range.\n6.1. Consider a beam of pions with definite momentum of 10.0 GeV/c moving in air\nat pressure 6 atm. Find out the angular difference δθ associated with the two ends of\nthe visible range.\n6.2. On this basis, study qualitatively the effect of the dispersion on the ring image\nof pions with momentum distributed over an interval centered at p = 10 GeV/c and\nhaving a half width at half height ∆p = 0.3 GeV/c.\n6.2.1. Calculate the broadening due to dispersion (varying refraction index) and that\ndue to achromaticity of the beam (varying momentum).\n6.2.2. Describe how the color of the ring changes when going from its inner to outer\nedges by checking the appropriate boxes in the Answer Sheet.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2008_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "3.1 (protons)",
+        "question": "Minimal air pressure Pmin for protons to emit Cherenkov light",
+        "answer_value": 16,
+        "answer_unit": "atm",
+        "quote": "Pmin = 16 atm"
+      },
+      {
+        "part": "3.1 (kaons)",
+        "question": "Minimal air pressure Pmin for kaons to emit Cherenkov light",
+        "answer_value": 4.6,
+        "answer_unit": "atm",
+        "quote": "Pmin = 4.6 atm"
+      },
+      {
+        "part": "3.1 (pions)",
+        "question": "Minimal air pressure Pmin for pions to emit Cherenkov light",
+        "answer_value": 0.36,
+        "answer_unit": "atm",
+        "quote": "Pmin = 0.36 atm"
+      },
+      {
+        "part": "3.2 (θκ)",
+        "question": "Kaon Cherenkov angle at P1/2",
+        "answer_value": 1.6,
+        "answer_unit": "deg",
+        "quote": "θκ = 1.6o;"
+      },
+      {
+        "part": "3.2 (θπ)",
+        "question": "Pion Cherenkov angle at P1/2",
+        "answer_value": 3.2,
+        "answer_unit": "deg",
+        "quote": "θπ = 2θκ = 3.2o.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "4.1",
+        "question": "Derivative of kaon Cherenkov angle wrt momentum",
+        "answer_value": 0.51,
+        "answer_unit": "deg/(GeV/c)",
+        "quote": "∆p = 0.51",
+        "answer_in_statement": true
+      },
+      {
+        "part": "5.1",
+        "question": "Minimal kinetic energy for Cherenkov emission in water",
+        "answer_value": 0.517,
+        "answer_unit": "",
+        "quote": "= 0.517 Mc2"
+      },
+      {
+        "part": "5.2 (Tmin_alpha)",
+        "question": "Minimal kinetic energy for α particles in water",
+        "answer_value": 1.96,
+        "answer_unit": "GeV",
+        "quote": "For α particles, Tmin = 0.517 × 3.8 GeV = 1.96 GeV."
+      },
+      {
+        "part": "5.2 (Tmin_electron)",
+        "question": "Minimal kinetic energy for electrons in water",
+        "answer_value": 0.264,
+        "answer_unit": "MeV",
+        "quote": "For electrons, Tmin = 0.517 × 0.51 MeV = 0.264 MeV."
+      },
+      {
+        "part": "6.1",
+        "question": "Angular difference due to wavelength dispersion",
+        "answer_value": 0.033,
+        "answer_unit": "deg",
+        "quote": "θ = 0.033o."
+      },
+      {
+        "part": "6.2.1",
+        "question": "Broadening due to dispersion (half width at half height)",
+        "answer_value": 0.017,
+        "answer_unit": "deg",
+        "quote": "2δθ = 0.017o."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2008_t3",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2008,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "CHANGE OF AIR TEMPERATURE WITH ALTITUDE, ATMO-\nSPHERIC STABILITY AND AIR POLLUTION\nVertical motion of air governs many atmospheric processes, such as the formation of\nclouds and precipitation and the dispersal of air pollutants. If the atmosphere is stable,\nvertical motion is restricted and air pollutants tend to be accumulated around the\nemission site rather than dispersed and diluted. Meanwhile, in an unstable atmosphere,\nvertical motion of air encourages the vertical dispersal of air pollutants. Therefore, the\npollutants’ concentrations depend not only on the strength of emission sources but also\non the stability of the atmosphere.\nWe shall determine the atmospheric stability by using the concept of air parcel in me-\nteorology and compare the temperature of the air parcel rising or sinking adiabatically\nin the atmosphere to that of the surrounding air. We will see that in many cases an\nair parcel containing air pollutants and rising from the ground will come to rest at a\ncertain altitude, called a mixing height. The greater the mixing height, the lower the\nair pollutant concentration. We will evaluate the mixing height and the concentration\nof carbon monoxide emitted by motorbikes in the Hanoi metropolitan area for a morn-\ning rush hour scenario, in which the vertical mixing is restricted due to a temperature\ninversion (air temperature increases with altitude) at elevations above 119 m.\nLet us consider the air as an ideal diatomic gas, with molar mass µ = 29 g/mol.\nQuasi equilibrium adiabatic transformation obey the equation pV γ = const, where\nγ = cp\ncV\nis the ratio between isobaric and isochoric heat capacities of the gas.\nThe student may use the following data if necessary:\nThe universal gas constant is R = 8.31 J/(mol.K).\nThe atmospheric pressure on ground is p0 = 101.3 kPa\nThe acceleration due to gravity is constant, g = 9.81 m/s2\nThe molar isobaric heat capacity is cp = 7\n2R for air.\nThe molar isochoric heat capacity is cV = 5\n2R for air.\nMathematical hints\na.\n∫\ndx\nA + Bx = 1\nB\n∫d(A + Bx)\nA + Bx\n= 1\nB ln(A + Bx)\nb. The solution of the differential equation dx\ndt + Ax = B (with A and B constant) is\nx(t) = x1(t) + B\nA where x1(t) is the solution of the differential equation dx\ndt + Ax = 0.\nc.\nlimx→∞\n(\n1 + 1\nx\n)x = e\n1. Change of pressure with altitude.\n1.1. Assume that the temperature of the atmosphere is uniform and equal to T0. Write\ndown the expression giving the atmospheric pressure p as a function of the altitude z.\n1.2. Assume that the temperature of the atmosphere varies with the altitude according\nto the relation\nT(z) = T(0) −Λz\nwhere Λ is a constant, called the temperature lapse rate of the atmosphere (the vertical\ngradient of temperature is - Λ).\n1.2.1. Write down the expression giving the atmospheric pressure p as a function of\nthe altitude z.\n1.2.2.\nA process called free convection occurs when the air density increases with\naltitude. At which values of Λ does the free convection occur?\n2. Change of the temperature of an air parcel in vertical motion\n\nConsider an air parcel moving upward and downward in the atmosphere.\nAn air\nparcel is a body of air of suﬀicient dimension, several meters across, to be treated as\nan independent thermodynamical entity, yet small enough for its temperature to be\nconsidered uniform. The vertical motion of an air parcel can be treated as a quasi\nadiabatic process, i.e. the exchange of heat with the surrounding air is negligible. If\nthe air parcel rises in the atmosphere, it expands and cools. Conversely, if it moves\ndownward, the increasing outside pressure will compress the air inside the parcel and\nits temperature will increase.\nAs the size of the parcel is not large, the atmospheric pressure at different points on the\nparcel boundary can be considered to have the same value p(z), with z - the altitude\nof the parcel center. The temperature in the parcel is uniform and equals to Tparcel(z),\nwhich is generally different from the temperature of the surrounding air T(z). In parts\n2.1 and 2.2, we do not make any assumption about the form of T(z).\n2.1. The change of the parcel temperature Tparcel with altitude is defined by dTparcel\ndz\n=\n−G. Derive the expression of G (T, Tparcel).\n2.2. Consider a special atmospheric condition in which at any altitude z the tempera-\nture T of the atmosphere equals to that of the parcel Tparcel, T(z) = Tparcel(z). We use\nΓ to denote the value of G when T = Tparcel, that is Γ = −dTparcel\ndz\n(with T = Tparcel).\nΓ is called dry adiabatic lapse rate.\n2.2.1. Derive the expression of Γ\n2.2.2. Calculate the numerical value of Γ.\n2.2.3. Derive the expression of the atmospheric temperature T(z) as a function of the\naltitude.\n2.3. Assume that the atmospheric temperature depends on altitude according to the\nrelation T(z) = T(0) −Λz, where Λ is a constant. Find the dependence of the parcel\ntemperature Tparcel(z) on altitude z.\n2.4.\nWrite down the approximate expression of Tparcel(z) when |Λz| << T(0) and\nT(0) ≈Tparcel(0).\n3. The atmospheric stability.\nIn this part, we assume that T changes linearly with altitude.\n3.1. Consider an air parcel initially in equilibrium with its surrounding air at altitude\nz0, i.e. it has the same temperature T(z0) as that of the surrounding air. If the parcel\nis moved slightly up and down (e.g.\nby atmospheric turbulence), one of the three\nfollowing cases may occur:\n- The air parcel finds its way back to the original altitude z0, the equilibrium of the\nparcel is stable. The atmosphere is said to be stable.\n- The parcel keeps moving in the original direction, the equilibrium of the parcel is\nunstable. The atmosphere is unstable.\n- The air parcel remains at its new position, the equilibrium of the parcel is indifferent.\nThe atmosphere is said to be neutral.\nWhat is the condition on Λ for the atmosphere to be stable, unstable or neutral?\n3.2. A parcel has its temperature on ground Tparcel(0) higher than the temperature\nT(0) of the surrounding air. The buoyancy force will make the parcel rise. Derive\nthe expression for the maximal altitude the parcel can reach in the case of a stable\natmosphere in terms of Λ and Γ.\n4. The mixing height\n4.1. Table 1 shows air temperatures recorded by a radio sounding balloon at 7: 00\nam on a November day in Hanoi. The change of temperature with altitude can be\napproximately described by the formula T(z) = T(0) −Λz with different lapse rates Λ\n\nin the three layers 0 < z < 96 m, 96 m < z < 119 m and 119 m < z < 215 m.\nConsider an air parcel with temperature Tparcel(0) = 22oC ascending from ground.\nOn the basis of the data given in Table 1 and using the above linear approximation,\ncalculate the temperature of the parcel at the altitudes of 96 m and 119 m.\n4.2. Determine the maximal elevation H the parcel can reach, and the temperature\nTparcel(H) of the parcel.\nH is called the mixing height. Air pollutants emitted from ground can mix with the\nair in the atmosphere (e.g. by wind, turbulence and dispersion) and become diluted\nwithin this layer.\nTable 1\nData recorded by a radio sounding balloon at 7:00 am on a November day in Hanoi.\nAltitude, m\nTemperature, ◦C\n5\n21.5\n60\n20.6\n64\n20.5\n69\n20.5\n75\n20.4\n81\n20.3\n90\n20.2\n96\n20.1\n102\n20.1\n109\n20.1\n113\n20.1\n119\n20.1\n128\n20.2\n136\n20.3\n145\n20.4\n153\n20.5\n159\n20.6\n168\n20.8\n178\n21.0\n189\n21.5\n202\n21.8\n215\n22.0\n225\n22.1\n234\n22.2\n246\n22.3\n257\n22.3\n5. Estimation of carbon monoxide (CO) pollution during a morning mo-\ntorbike rush hour in Hanoi.\nHanoi metropolitan area can be approximated by a rectangle with base dimensions L\nand W as shown in the figure, with one side taken along the south-west bank of the\nRed River.\n\nIt is estimated that during the morning rush hour, from 7:00 am to 8:00 am, there are\n8x105 motorbikes on the road, each running on average 5 km and emitting 12 g of CO\nper kilometer. The amount of CO pollutant is approximately considered as emitted\nuniformly in time, at a constant rate M during the rush hour. At the same time, the\nclean north-east wind blows perpendicularly to the Red River (i.e. perpendicularly to\nthe sides L of the rectangle) with velocity u, passes the city with the same velocity,\nand carries a part of the CO-polluted air out of the city atmosphere.\nAlso, we use the following rough approximate model:\n• The CO spreads quickly throughout the entire volume of the mixing layer above\nthe Hanoi metropolitan area, so that the concentration C(t) of CO at time t can\nbe assumed to be constant throughout that rectangular box of dimensions L, W\nand H.\n• The upwind air entering the box is clean and no pollution is assumed to be lost\nfrom the box through the sides parallel to the wind.\n• Before 7:00 am, the CO concentration in the atmosphere is negligible.\n5.1. Derive the differential equation determining the CO pollutant concentration C(t)\nas a function of time.\n5.2. Write down the solution of that equation for C(t).\n5.3. Calculate the numerical value of the concentration C(t) at 8:00 a.m.\nGiven L = 15 km, W = 8 km, u = 1 m/s.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2008_Q3_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1.2.2",
+        "question": "At which values of Λ does free convection occur?",
+        "answer_value": 0.034,
+        "answer_unit": "K/m",
+        "quote": "= 0.034 K"
+      },
+      {
+        "part": "2.2.2",
+        "question": "Calculate the numerical value of dry adiabatic lapse rate Γ.",
+        "answer_value": 0.00978,
+        "answer_unit": "K/m",
+        "quote": "= 0.00978 K"
+      },
+      {
+        "part": "4.1 (Tparcel(96 m))",
+        "question": "Calculate parcel temperature at 96 m altitude.",
+        "answer_value": 294.0,
+        "answer_unit": "K",
+        "quote": "Tparcel(96 m) = 294.04 K ≈294.0 K"
+      },
+      {
+        "part": "4.1 (Tparcel(119 m))",
+        "question": "Calculate parcel temperature at 119 m altitude.",
+        "answer_value": 293.81,
+        "answer_unit": "K",
+        "quote": "Tparcel(119 m) = 293.81 K"
+      },
+      {
+        "part": "4.2 (h)",
+        "question": "Determine maximal elevation h the parcel can reach in layer 3.",
+        "answer_value": 23,
+        "answer_unit": "m",
+        "quote": "From this relation, we can find Tparcel(119 m) ≈293.82 K and h = 23 m .",
+        "answer_in_statement": true
+      },
+      {
+        "part": "4.2 (H)",
+        "question": "Calculate the mixing height H.",
+        "answer_value": 142,
+        "answer_unit": "m",
+        "quote": "H = 119 + 23 = 142 m."
+      },
+      {
+        "part": "4.2 (Tparcel(H))",
+        "question": "Calculate parcel temperature at mixing height H.",
+        "answer_value": 293.6,
+        "answer_unit": "K",
+        "quote": "Tparcel(142 m) = 293.6 K"
+      },
+      {
+        "part": "5.3",
+        "question": "Calculate CO concentration at 8:00 am.",
+        "answer_value": 2.3,
+        "answer_unit": "mg/m3",
+        "quote": "C(3600 s) = 6.35 × (1 −0.64) = 2.3 mg/m3",
+        "answer_in_statement": true
+      }
+    ]
+  },
+  {
+    "id": "ipho-2009_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2009,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "THEORETICAL PROBLEM No. 1\nEVOLUTION OF THE EARTH-MOON SYSTEM\nScientists can determine the distance Earth-Moon with great precision. They achieve\nthis by bouncing a laser beam on special mirrors deposited on the Moon’s surface by\nastronauts in 1969, and measuring the round travel time of the light (see Figure 1).\nFigure 1. A laser beam sent from an observatory is used to measure accurately the\ndistance between the Earth and the Moon.\nWith these observations, they have directly measured that the Moon is slowly receding\nfrom the Earth. That is, the Earth-Moon distance is increasing with time. This is\nhappening because due to tidal torques the Earth is transferring angular momentum\nto the Moon, see Figure 2. In this problem you will derive the basic parameters of the\nphenomenon.\nFigure 2. The Moon’s gravity produces tidal deformations or “bulges” in the Earth.\nBecause of the Earth’s rotation, the line that goes through the bulges is not aligned\nwith the line between the Earth and the Moon. This misalignment produces a torque\nthat transfers angular momentum from the Earth’s rotation to the Moon’s translation.\nThe drawing is not to scale.\n1. Conservation of Angular Momentum.\nLet L1 be the present total angular momentum of the Earth-Moon system. Now, make\nthe following assumptions: i) L1 is the sum of the rotation of the Earth around its axis\n\nand the translation of the Moon in its orbit around the Earth only. ii) The Moon’s orbit\nis circular and the Moon can be taken as a point. iii) The Earth’s axis of rotation and\nthe Moon’s axis of revolution are parallel. iv) To simplify the calculations, we take the\nmotion to be around the center of the Earth and not the center of mass. Throughout\nthe problem, all moments of inertia, torques and angular momenta are defined around\nthe axis of the Earth. v) Ignore the influence of the Sun.\n1a\nWrite down the equation for the present total angular momentum of the Earth-\nMoon system. Set this equation in terms of IE, the moment of inertia of the Earth;\nωE1, the present angular frequency of the Earth’s rotation; IM1, the present moment\nof inertia of the Moon with respect to the Earth’s axis; and ωM1, the present angular\nfrequency of the Moon’s orbit.\n0.2\nThis process of transfer of angular momentum will end when the period of rotation of\nthe Earth and the period of revolution of the Moon around the Earth have the same\nduration. At this point the tidal bulges produced by the Moon on the Earth will be\naligned with the line between the Moon and the Earth and the torque will disappear.\n1b\nWrite down the equation for the final total angular momentum L2 of the Earth-\nMoon system. Make the same assumptions as in Question 1a. Set this equation in\nterms of IE, the moment of inertia of the Earth; ω2, the final angular frequency of the\nEarth’s rotation and Moon’s translation; and IM2, the final moment of inertia of the\nMoon.\n0.2\n1c\nNeglecting the contribution of the Earth’s rotation to the final total angular mo-\nmentum, write down the equation that expresses the angular momentum conservation\nfor this problem.\n0.3\n2. Final Separation and Final Angular Frequency of the Earth-Moon Sys-\ntem.\nAssume that the gravitational equation for a circular orbit (of the Moon around the\nEarth) is always valid. Neglect the contribution of the Earth’s rotation to the final\ntotal angular momentum.\n2a\nWrite down the gravitational equation for the circular orbit of the Moon around\nthe Earth, at the final state, in terms of ME, ω2, G and the final separation D2 between\nthe Earth and the Moon. ME is the mass of the Earth and G is the gravitational\nconstant.\n0.2\n2b\nWrite down the equation for the final separation D2 between the Earth and the\nMoon in terms of the known parameters, L1, the total angular momentum of the\nsystem, ME and MM, the masses of the Earth and Moon, respectively, and G.\n0.5\n2c\nWrite down the equation for the final angular frequency ω2 of the Earth-Moon\nsystem in terms of the known parameters L1, ME, MM and G.\n0.5\nBelow you will be asked to find the numerical values of D2 and ω2. For this you need\nto know the moment of inertia of the Earth.\n2d\nWrite down the equation for the moment of inertia of the Earth IE assuming it\nis a sphere with inner density ρi from the center to a radius ri, and with outer density\nρo from the radius ri to the surface at a radius ro (see Figure 3).\n0.5\nFigure 3. The Earth as a sphere with two densities, ρi and ρo.\n\nDetermine the numerical values requested in this problem always to two significant\ndigits.\n2e\nEvaluate the moment of inertia of the Earth IE, using ρi = 1.3 × 104 kg m−3,\nri = 3.5 × 106 m, ρo = 4.0 × 103 kg m−3, and ro = 6.4 × 106 m.\n0.2\nThe masses of the Earth and Moon are ME = 6.0 × 1024 kg and MM = 7.3 × 1022 kg,\nrespectively. The present separation between the Earth and the Moon is D1 = 3.8 ×\n108 m. The present angular frequency of the Earth’s rotation is ωE1 = 7.3 × 10−5 s−1.\nThe present angular frequency of the Moon’s translation around the Earth is ωM1 =\n2.7 × 10−6 s−1, and the gravitational constant is G = 6.7 × 10−11 m3 kg−1 s−2.\n2f\nEvaluate the numerical value of the total angular momentum of the system, L1.\n0.2\n2g\nFind the final separation D2 in meters and in units of the present separation D1.\n0.3\n2h\nFind the final angular frequency ω2 in s−1, as well as the final duration of the day\nin units of present days.\n0.3\nVerify that the assumption of neglecting the contribution of the Earth’s rotation to\nthe final total angular momentum is justified by finding the ratio of the final angular\nmomentum of the Earth to that of the Moon. This should be a small quantity.\n2i\nFind the ratio of the final angular momentum of the Earth to that of the Moon.\n0.2\n3. How much is the Moon receding per year?\nNow, you will find how much the Moon is receding from the Earth each year. For\nthis, you will need to know the equation for the torque acting at present on the Moon.\nAssume that the tidal bulges can be approximated by two point masses, each of mass\nm, located on the surface of the Earth, see Fig. 4. Let θ be the angle between the line\nthat goes through the bulges and the line that joins the centers of the Earth and the\nMoon.\nFigure 4. Schematic diagram to estimate the torque produced on the Moon by the\nbulges on the Earth. The drawing is not to scale.\n3a\nFind Fc, the magnitude of the force produced on the Moon by the closest point\nmass.\n0.4\n3b\nFind Ff, the magnitude of the force produced on the Moon by the farthest point\nmass.\n0.4\nYou may now evaluate the torques produced by the point masses.\n3c\nFind the magnitude of τc, the torque produced by the closest point mass.\n0.4\n3d\nFind the magnitude of τf, the torque produced by the farthest point mass.\n0.4\n3e\nFind the magnitude of the total torque τ produced by the two masses.\nSince\n\nro << D1 you should approximate your expression to lowest significant order in ro/D1.\nYou may use that (1 + x)a ≈1 + ax, if x << 1.\n1.0\n3f\nCalculate the numerical value of the total torque τ, taking into account that θ = 3◦\nand that m = 3.6 × 1016 kg (note that this mass is of the order of 10−8 times the mass\nof the Earth).\n0.5\nSince the torque is the rate of change of angular momentum with time, find the increase\nin the distance Earth-Moon at present, per year. For this step, express the angular\nmomentum of the Moon in terms of MM, ME, D1 and G only.\n3g\nFind the increase in the distance Earth-Moon at present, per year.\n1.0\nFinally, estimate how much the length of the day is increasing each year.\n3h\nFind the decrease of ωE1 per year and how much is the length of the day at present\nincreasing each year.\n1.0\n4. Where is the energy going?\nIn contrast to the angular momentum, that is conserved, the total (rotational plus\ngravitational) energy of the system is not. We will look into this in this last section.\n4a\nWrite down an equation for the total (rotational plus gravitational) energy of the\nEarth-Moon system at present, E. Put this equation in terms of IE, ωE1, MM, ME,\nD1 and G only.\n0.4\n4b\nWrite down an equation for the change in E, ∆E, as a function of the changes\nin D1 and in ωE1. Evaluate the numerical value of ∆E for a year, using the values of\nchanges in D1 and in ωE1 found in questions 3g and 3h.\n0.4\nVerify that this loss of energy is consistent with an estimate for the energy dissipated\nas heat in the tides produced by the Moon on the Earth. Assume that the tides rise,\non the average by 0.5 m, a layer of water h = 0.5 m deep that covers the surface of the\nEarth (for simplicity assume that all the surface of the Earth is covered with water).\nThis happens twice a day. Further assume that 10% of this gravitational energy is\ndissipated as heat due to viscosity when the water descends. Take the density of water\nto be ρwater = 103 kg m−3, and the gravitational acceleration on the surface of the\nEarth to be g = 9.8 m s−2.\n4c\nWhat is the mass of this surface layer of water?\n0.2\n4d\nCalculate how much energy is dissipated in a year? How does this compare with\nthe energy lost per year by the Earth-Moon system at present?\n0.3",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2009_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "2f",
+        "question": "Evaluate the numerical value of the total angular momentum of the system, L1",
+        "answer_value": 3.4e+34,
+        "answer_unit": "kg*m^2/s",
+        "quote": "L1 = IEωE1 + IM1ωM1 = 3.4 × 1034 kg m2 s−1"
+      },
+      {
+        "part": "2g (D2)",
+        "question": "Find the final separation D2 in meters",
+        "answer_value": 540000000.0,
+        "answer_unit": "m",
+        "quote": "2g D2 = 5.4 × 108 m, that is D2 = 1.4 D1."
+      },
+      {
+        "part": "2g (D2/D1)",
+        "question": "Find the final separation D2 in units of the present separation D1",
+        "answer_value": 1.4,
+        "answer_unit": "",
+        "quote": "2g D2 = 5.4 × 108 m, that is D2 = 1.4 D1."
+      },
+      {
+        "part": "2h (\u0003 2)",
+        "question": "Find the final angular frequency \u0003 2 in s\u0000b11",
+        "answer_value": 1.6e-06,
+        "answer_unit": "1/s",
+        "quote": "2h ω2 = 1.6 × 10−6 s−1, that is, a period of 46 days."
+      },
+      {
+        "part": "2h (final day period)",
+        "question": "Find the final duration of the day in units of present days",
+        "answer_value": 46,
+        "answer_unit": "day",
+        "quote": "2h ω2 = 1.6 × 10−6 s−1, that is, a period of 46 days."
+      },
+      {
+        "part": "3f",
+        "question": "Calculate the numerical value of the total torque \u0003",
+        "answer_value": 4.1e+16,
+        "answer_unit": "N*m",
+        "quote": "= 4.1 × 1016 N m"
+      },
+      {
+        "part": "3g",
+        "question": "Find the increase in the distance Earth-Moon at present, per year",
+        "answer_value": 0.034,
+        "answer_unit": "m",
+        "quote": "That for ∆t = 3.1 × 107 s = 1 year, gives ∆D1 = 0.034 m. This is the yearly increase"
+      },
+      {
+        "part": "3h (\u00039\u0003E1)",
+        "question": "Find the decrease of \u0003E1 per year",
+        "answer_value": -1.6e-14,
+        "answer_unit": "1/s",
+        "quote": "∆ωE1 = −1.6 × 10−14 s−1."
+      },
+      {
+        "part": "3h (\u00039PE)",
+        "question": "Find how much the length of the day is increasing each year",
+        "answer_value": 1.9e-05,
+        "answer_unit": "s",
+        "quote": "∆PE = 1.9 × 10−5 s."
+      },
+      {
+        "part": "4c",
+        "question": "What is the mass of this surface layer of water?",
+        "answer_value": 2.6e+17,
+        "answer_unit": "kg",
+        "quote": "o × h × ρwater kg = 2.6 × 1017 kg."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2010_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2010,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "2. Chimney physics\nIntroduction\nGaseous products of burning are released into the atmosphere of temperature TAir\nthrough a high chimney of cross-section A and height h (see Fig. 1). The solid matter\nis burned in the furnace which is at temperature TSmoke. The volume of gases produced\nper unit time in the furnace is B.\nAssume that:\n• the velocity of the gases in the furnace is negligibly small\n• the density of the gases (smoke) does not differ from that of the air at the same\ntemperature and pressure; while in furnace, the gases can be treated as ideal\n• the pressure of the air changes with height in accordance with the hydrostatic\nlaw; the change of the density of the air with height is negligible\n• the flow of gases fulfills the Bernoulli equation which states that the following\nquantity is conserved in all points of the flow:\n1\n2ρv2(z) + ρgz + p(z) = const,\nwhere ρ is the density of the gas, v(z) is its velocity, p(z) is pressure, and z is\nthe height\n• the change of the density of the gas is negligible throughout the chimney\nFig 1. Sketch of a chimney of height h with a furnace at temperature TSmoke .\nTask 1\na) What is the minimal height of the chimney needed in order that the chimney func-\ntions eﬀiciently, so that it can release all of the produced gas into the atmosphere?\nExpress your result in terms of B, A, TAir, g = 9.81 m/s2, ∆T = TSmoke-TAir. Impor-\ntant: in all subsequent tasks assume that this minimal height is the height\nof the chimney. (3.5 points)\nb) Assume that two chimneys are built to serve exactly the same purpose. Their cross\nsections are identical, but are designed to work in different parts of the world: one in\ncold regions, designed to work at an average atmospheric temperature of -30 ◦C and\nthe other in warm regions, designed to work at an average atmospheric temperature of\n30 ◦C. The temperature of the furnace is 400 ◦C. It was calculated that the height of\nthe chimney designed to work in cold regions is 100 m. How high is the other chimney?\n(0.5 points)\n\nc) How does the velocity of the gases vary along the height of the chimney? Make\na sketch/diagram assuming that the chimney cross-section does not change along the\nheight. Indicate the point where the gases enter the chimney. (0.6 points)\nd) How does the pressure of the gases vary along the height of the chimney? (0.5\npoints)\nSolar power plant\nThe flow of gases in a chimney can be used to construct a particular kind of solar\npower plant (solar chimney). The idea is illustrated in Fig. 2. The Sun heats the air\nunderneath the collector of area S with an open periphery to allow the undisturbed\ninflow of air (see Fig. 2). As the heated air rises through the chimney (thin solid\narrows), new cold air enters the collector from its surrounding (thick dotted arrows)\nenabling a continuous flow of air through the power plant. The flow of air through\nthe chimney powers a turbine, resulting in the production of electrical energy. The\nenergy of solar radiation per unit time per unit of horizontal area of the collector is G.\nAssume that all that energy can be used to heat the air in the collector (the mass heat\ncapacity of the air is c, and one can neglect its dependence on the air temperature).\nWe define the eﬀiciency of the solar chimney as the ratio of the kinetic energy of the\ngas flow and the solar energy absorbed in heating of the air prior to its entry into the\nchimney.\nFig 2. Sketch of a solar power plant.\nTask 2\na) What is the eﬀiciency of the solar chimney power plant? (2.0 points)\nb) Make a diagram showing how the eﬀiciency of the chimney changes with its height.\n(0.4 points)\nManzanares prototype\nThe prototype chimney built in Manzanares, Spain, had a height of 195 m, and a\nradius 5 m. The collector is circular with diameter of 244 m. The specific heat of the\nair under typical operational conditions of the prototype solar chimney is 1012 J/kg K,\nthe density of the hot air is about 0.9 kg/m3, and the typical temperature of the\natmosphere TAir = 295 K.\nIn Manzanares, the solar power per unit of horizontal\nsurface is typically 150 W/m2 during a sunny day.\nTask 3\n\na) What is the eﬀiciency of the prototype power plant? Write down the numerical\nestimate. (0.3 points)\nb) How much power could be produced in the prototype power plant? (0.4 points)\nc) How much energy could the power plant produce during a typical sunny day? (0.3\npoints)\nTask 4\na) How large is the rise in the air temperature as it enters the chimney (warm air)\nfrom the surrounding (cold air)? Write the general formula and evaluate it for the\nprototype chimney. (1.0 points)\nb) What is the mass flow rate of air through the system? (0.5 points)",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2010_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1a",
+        "question": "minimal height of the chimney",
+        "answer_value": 145,
+        "answer_unit": "m",
+        "quote": "; h(30) = 145m.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "1b",
+        "question": "height of chimney at 30°C",
+        "answer_value": 145,
+        "answer_unit": "m",
+        "quote": "; h(30) = 145m.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "2a",
+        "question": "efficiency of the solar chimney power plant",
+        "answer_value": 0.0064,
+        "answer_unit": "",
+        "quote": "= 0.0064 = 0.64%.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "3a",
+        "question": "efficiency of the prototype power plant",
+        "answer_value": 0.0064,
+        "answer_unit": "",
+        "quote": "= 0.0064 = 0.64%.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "3b",
+        "question": "power produced by the prototype power plant",
+        "answer_value": 45000,
+        "answer_unit": "W",
+        "quote": "P = GSη = G(D/2)2πη = 45 kW.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "3c",
+        "question": "energy produced during a sunny day",
+        "answer_value": 360,
+        "answer_unit": "kWh",
+        "quote": "c) If there are 8 sunny hours per day we get 360kWh.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4a",
+        "question": "rise in air temperature entering chimney",
+        "answer_value": 9.1,
+        "answer_unit": "K",
+        "quote": "≈9.1 K.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b",
+        "question": "mass flow rate of air through the system",
+        "answer_value": 760,
+        "answer_unit": "kg/s",
+        "quote": "w = 760 kg/s.",
+        "warning": "part label not written like this in the problem"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2010_t3",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2010,
+    "grade": 12,
+    "topic": "modern",
+    "difficulty": 4,
+    "statement_en": "3. Simple model of an atomic nucleus\nIntroduction\nAlthough atomic nuclei are quantum objects, a number of phenomenological laws for\ntheir basic properties (like radius or binding energy) can be deduced from simple\nassumptions: (i) nuclei are built from nucleons (i.e. protons and neutrons); (ii) strong\nnuclear interaction holding these nucleons together has a very short range (it acts only\nbetween neighboring nucleons); (iii) the number of protons (Z) in a given nucleus is\napproximately equal to the number of neutrons (N), i.e. Z ≈N ≈A/2, where A is\nthe total number of nucleons (A ≫1). Important: Use these assumptions in Tasks\n1-4 below.\nTask 1 - Atomic nucleus as closely packed system of nucleons\nIn a simple model, an atomic nucleus can be thought of as a ball consisting of closely\npacked nucleons [see Fig. 1(a)], where the nucleons are hard balls of radius rN = 0.85\nfm (1 fm = 10−15 m). The nuclear force is present only for two nucleons in contact.\nThe volume of the nucleus V is larger than the volume of all nucleons AVN, where VN =\n4\n3r3\nNπ. The ratio f = AVN/V is called the packing factor and gives the percentage of\nspace filled by the nuclear matter.\nFig. 1. (a) An atomic nucleus as a ball of closely packed nucleons. (b) The SC\npacking.\na) Calculate what would be the packing factor f if nucleons were arranged in a “simple\ncubic” (SC) crystal system, where each nucleon is centered on a lattice point of an\ninfinite cubic lattice [see Fig. 1(b)]. (0.3 points)\nImportant: In all subsequent tasks, assume that the actual packing factor for nuclei\nis equal to the one from Task 1a. If you are not able to calculate it, in subsequent\ntasks use f = 1/2.\nb) Estimate the average mass density ρm, charge density ρc, and the radius R for a\nnucleus having A nucleons. The average mass of a nucleon is 1.67 · 10−27 kg. (1.0\npoints)\nTask 2 - Binding energy of atomic nuclei – volume and surface terms\nBinding energy of a nucleus is the energy required to disassemble it into separate\nnucleons and it essentially comes from the attractive nuclear force of each nucleon with\nits neighbors. If a given nucleon is not on the surface of the nucleus, it contributes to the\ntotal binding energy with aV = 15.8 MeV (1 MeV = 1.602·10−13 J). The contribution of\none surface nucleon to the binding energy is approximately aV /2. Express the binding\nenergy Eb of a nucleus with A nucleons in terms of A, aV , and f, and by including the\nsurface correction. (1.9 points)\nTask 3 - Electrostatic (Coulomb) effects on the binding energy\nThe electrostatic energy of a homogeneously charged ball (with radius R and total\ncharge Q0) is\nUc =\n3Q2\n0\n20πε0R,\n\nwhere ε0 = 8.85 · 10−12 C2N−1m−2.\na) Apply this formula to get the electrostatic energy of a nucleus. In a nucleus, each\nproton is not acting upon itself (by Coulomb force), but only upon the rest of the\nprotons. One can take this into account by replacing Z2 →Z(Z −1) in the obtained\nformula. Use this correction in subsequent tasks. (0.4 points)\nb) Write down the complete formula for binding energy, including the main (volume)\nterm, the surface correction term and the obtained electrostatic correction. (0.3 points)\nTask 4 - Fission of heavy nuclei\nFission is a nuclear process in which a nucleus splits into smaller parts (lighter nuclei).\nSuppose that a nucleus with A nucleons splits into only two equal parts as depicted in\nFig. 2.\na) Calculate the total kinetic energy of the fission products Ekin when the centers of\ntwo lighter nuclei are separated by the distance d ≥2R (A/2), where R (A/2) is their\nradius. The large nucleus was initially at rest. (1.3 points)\nb) Assume that d = 2R (A/2) and evaluate the expression for Ekin obtained in part\na) for A = 100, 150, 200 and 250 (express the results in units of MeV). Estimate the\nvalues of A for which fission is possible in the model described above? (1.0 points)\nFig. 2. A schematic description of nuclear fission in our model.\nTask 5 – Transfer reactions\na) In modern physics, the energetics of nuclei and their reactions is described in terms of\nmasses. For example, if a nucleus (with zero velocity) is in an excited state with energy\nEexc above the ground state, its mass is m = m0 +Eexc/c2, where m0 is its mass in the\nground state at rest. The nuclear reaction 16O+54Fe→12C+58Ni is an example of the\nso-called “transfer reactions”, in which a part of one nucleus (“cluster”) is transferred\nto the other (see Fig. 3). In our example the transferred part is a 4He-cluster (α\n-particle). The transfer reactions occur with maximum probability if the velocity of\nthe projectile-like reaction product (in our case: 12C) is equal both in magnitude and\ndirection to the velocity of projectile (in our case: 16O). The target 54Fe is initially\nat rest. In the reaction, 58Ni is excited into one of its higher-lying states. Find the\nexcitation energy of that state (and express it units of MeV) if the kinetic energy of\nthe projectile 16O is 50 MeV. The speed of light is c = 3 · 108 m/s. (2.2 points)\n1.\nM(16O)\n15.99491 a.m.u.\n2.\nM(54Fe)\n53.93962 a.m.u.\n3.\nM(12C)\n12.00000 a.m.u.\n4.\nM(58Ni)\n57.93535 a.m.u.\nTable 1. The rest masses of the reactants in their ground states. 1 a.m.u.= 1.6605 · 10−27\nb) The 58Ni nucleus produced in the excited state discussed in the part a), deexcites into\nits ground state by emitting a gamma-photon in the direction of its motion. Consider\nthis decay in the frame of reference in which 58Ni is at rest to find the recoil energy of\n\n58Ni (i.e. kinetic energy which 58Ni acquires after the emission of the photon). What\nis the photon energy in that system? What is the photon energy in the lab system of\nreference (i.e. what would be the energy of the photon measured in the detector which\nis positioned in the direction in which the 58Ni nucleus moves)? (1.6 points)\nFig. 3. The schematics of a transfer reaction.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2010_Q3_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1a",
+        "question": "Calculate packing factor f for simple cubic system",
+        "answer_value": 0.52,
+        "answer_unit": "",
+        "quote": "= 0.52"
+      },
+      {
+        "part": "1b (\\rho_m)",
+        "question": "Estimate average mass density \\rho_m",
+        "answer_value": 3.4e+17,
+        "answer_unit": "kg/m^3",
+        "quote": "Numerically one gets: A=100 … Ekin= -33.95 MeV, A=150 … Ekin= -30.93 MeV,",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "1b (\\rho_c)",
+        "question": "Estimate average charge density \\rho_c",
+        "answer_value": 1.63e+25,
+        "answer_unit": "C/m^3",
+        "quote": "≈1.63 · 1025 C",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "1b (R)",
+        "question": "Estimate radius R for nucleus with A nucleons",
+        "answer_value": 1.06,
+        "answer_unit": "fm",
+        "quote": "0.521/3 A1/3 = 1.06 fm · A1/3.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "2",
+        "question": "Calculate binding energy E_b including surface correction",
+        "answer_value": 15.8,
+        "answer_unit": "MeV",
+        "quote": "15.8A −38.20A2/3 + 61.58A1/3 −33.09",
+        "answer_in_statement": true
+      },
+      {
+        "part": "3b",
+        "question": "Electrostatic correction to binding energy \\Delta E_b",
+        "answer_value": 0.815,
+        "answer_unit": "MeV",
+        "quote": "· 0.815 MeV ≈-0.204A5/3MeV + 0.409A2/3 MeV",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b (E_{kin})",
+        "question": "Evaluate kinetic energy E_kin for A=100",
+        "answer_value": -33.95,
+        "answer_unit": "MeV",
+        "quote": "Numerically one gets: A=100 … Ekin= -33.95 MeV, A=150 … Ekin= -30.93 MeV,",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b (E_{kin}) #2",
+        "question": "Evaluate kinetic energy E_kin for A=150",
+        "answer_value": -30.93,
+        "answer_unit": "MeV",
+        "quote": "Numerically one gets: A=100 … Ekin= -33.95 MeV, A=150 … Ekin= -30.93 MeV,",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b (E_{kin}) #3",
+        "question": "Evaluate kinetic energy E_kin for A=200",
+        "answer_value": -14.1,
+        "answer_unit": "MeV",
+        "quote": "A=200 … Ekin= -14.10 MeV, A=250 … Ekin= +15.06 MeV.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b (E_{kin}) #4",
+        "question": "Evaluate kinetic energy E_kin for A=250",
+        "answer_value": 15.06,
+        "answer_unit": "MeV",
+        "quote": "A=200 … Ekin= -14.10 MeV, A=250 … Ekin= +15.06 MeV.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "4b (A)",
+        "question": "Estimate nucleon number A for which fission is possible",
+        "answer_value": 227,
+        "answer_unit": "",
+        "quote": "gives that for A ≥227 fission is possible.",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5a (\\Delta m)",
+        "question": "Mass difference \\Delta m in reaction",
+        "answer_value": 0.00082,
+        "answer_unit": "a.m.u.",
+        "quote": "= 0.00082 a.m.u. =",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5a (Q)",
+        "question": "Q-value of reaction in MeV",
+        "answer_value": -0.761,
+        "answer_unit": "MeV",
+        "quote": "Q = −1.2237 · 10−13/1.602 · 10−13 = −0.761 MeV",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5a (E_{ex}(^{58}Ni))",
+        "question": "Excitation energy of 58Ni in MeV",
+        "answer_value": 10.866,
+        "answer_unit": "MeV",
+        "quote": "= 10.866 MeV",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5a (E_{ex}(^{58}Ni)) #2",
+        "question": "Excitation energy of 58Ni (relativistic) in MeV",
+        "answer_value": 10.8636,
+        "answer_unit": "MeV",
+        "quote": "Eγ = 10.8633 MeV",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5b (E_{\\gamma})",
+        "question": "Photon energy in 58Ni rest frame in MeV",
+        "answer_value": 10.8633,
+        "answer_unit": "MeV",
+        "quote": "Eγ = 10.8633 MeV",
+        "warning": "part label not written like this in the problem"
+      },
+      {
+        "part": "5b (E_{recoil})",
+        "question": "Recoil energy of 58Ni in MeV",
+        "answer_value": 0.0011,
+        "answer_unit": "MeV",
+        "quote": "Erecoil = Ex(58Ni) −Eγ = 1.1 keV",
+        "warning": "part label not written like this in the problem",
+        "answer_in_statement": true
+      },
+      {
+        "part": "5b (E_{detector})",
+        "question": "Photon energy in lab frame in MeV",
+        "answer_value": 10.925,
+        "answer_unit": "MeV",
+        "quote": "1 −0.00565 = 10.925 MeV",
+        "warning": "part label not written like this in the problem"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2011_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2011,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "1. A Three-body Problem and LISA\nFIGURE 1 Coplanar orbits of three bodies.\n1.1\nTwo gravitating masses M and m are moving in circular orbits of radii R and r,\nrespectively, about their common centre of mass. Find the angular velocity ω0 of the\nline joining M and m in terms of R, r, M, m and the universal gravitational constant\nG.\n[1.5 points]\n1.2\nA third body of infinitesimal mass µ is placed in a coplanar circular orbit about\nthe same centre of mass so that µ remains stationary relative to both M and m as\nshown in Figure 1. Assume that the infinitesimal mass is not collinear with M and m.\nFind the values of the following parameters in terms of R and r:\n[3.5 points]\n1.2.1\ndistance from µ to M.\n1.2.2\ndistance from µ to m.\n1.2.3\ndistance from µ to the centre of mass.\n1.3\nConsider the case M = m. If µ is now given a small radial perturbation (along\nOµ), what is the angular frequency of oscillation of µ about the unperturbed position\nin terms of ω0? Assume that the angular momentum of µ is conserved. [3.2 points]\nThe Laser Interferometry Space Antenna (LISA) is a group of three identical space-\ncrafts for detecting low frequency gravitational waves. Each of the spacecrafts is placed\nat the corners of an equilateral triangle as shown in Figure 2 and Figure 3. The sides\n(or ‘arms’) are about 5.0 million kilometres long.\nThe LISA constellation is in an\nearth-like orbit around the Sun trailing the Earth by 20◦. Each of them moves on\na slightly inclined individual orbit around the Sun. Effectively, the three spacecrafts\nappear to roll about their common centre one revolution per year.\nThey are continuously transmitting and receiving laser signals between each other.\nOverall, they detect the gravitational waves by measuring tiny changes in the arm\nlengths using interferometric means. A collision of massive objects, such as blackholes,\nin nearby galaxies is an example of the sources of gravitational waves.\n\nFIGURE 2 Illustration of the LISA orbit. The three spacecraft roll about their centre\nof mass with a period of 1 year. Initially, they trail the Earth by 20◦. (Picture from\nD.A. Shaddock, “An Overview of the Laser Interferometer Space Antenna”,\nPublications of the Astronomical Society of Australia, 2009, 26, pp.128-132.).\nFIGURE 3 Enlarged view of the three spacecrafts trailing the Earth. A, B and C are\nthe three spacecrafts at the corners of the equilateral triangle.\n1.4\nIn the plane containing the three spacecrafts, what is the relative speed of one\nspacecraft with respect to another?\n[1.8 point]",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2011_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1.4 (v)",
+        "question": "relative speed of one spacecraft with respect to another",
+        "answer_value": 575,
+        "answer_unit": "m/s",
+        "quote": "2 cos 30◦= 575 m/s"
+      },
+      {
+        "part": "1.4 (vBC)",
+        "question": "speed of B as observed by C",
+        "answer_value": 996,
+        "answer_unit": "m/s",
+        "quote": "3v ≈996 m/s."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2011_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2011,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "2. An Electrified Soap Bubble\nA spherical soap bubble with internal air density ρi, temperature Ti and radius R0 is\nsurrounded by air with density ρa, atmospheric pressure Pa and temperature Ta. The\nsoap film has surface tension γ, density ρs and thickness t. The mass and the surface\ntension of the soap do not change with the temperature. Assume that R0 ≫t.\nThe increase in energy, dE, that is needed to increase the surface area of a soap-air\ninterface by dA, is given by dE = γdA where γ is the surface tension of the film.\n2.1\nFind the ratio ρiTi\nρaTa\nin terms of γ, Pa and R0.\n[1.7 point]\n2.2\nFind the numerical value of ρiTi\nρaTa\n−1 using γ = 0.0250 N m−1, R0 = 1.00 cm, and\nPa = 1.013 × 105 N m−2.\n[0.4 point]\n2.3\nThe bubble is initially formed with warmer air inside. Find the minimum nu-\nmerical value of Ti such that the bubble can float in still air.\nUse Ta = 300 K,\nρs = 1000 kg m−3, ρa = 1.30 kg m−3, t = 100 nm and g = 9.80 m s−2.\n[2.0 points]\nAfter the bubble is formed for a while, it will be in thermal equilibrium with the\nsurrounding. This bubble in still air will naturally fall towards the ground.\n2.4\nFind the minimum velocity u of an updraught (air flowing upwards) that will\nkeep the bubble from falling at thermal equilibrium. Give your answer in terms of\nρs, R0, g, t and the air’s coeﬀicient of viscosity η. You may assume that the velocity\nis small such that Stokes’s law applies, and ignore the change in the radius when\nthe temperature lowers to the equilibrium. The drag force from Stokes’ Law is F =\n6πηR0u.\n[1.6points]\n2.5\nCalculate the numerical value for u using η = 1.8 × 10−5 kg m−1 s−1.\n[0.4\npoint]\nThe above calculations suggest that the terms involving the surface tension γ add very\nlittle to the accuracy of the result. In all of the questions below, you can neglect the\nsurface tension terms.\n2.6\nIf this spherical bubble is now electrified uniformly with a total charge q, find an\nequation describing the new radius R1 in terms of R0, Pa, q and the permittivity of\nfree space ε0.\n[2.0points]\n2.7\nAssume that the total charge is not too large (i.e.\nq2\nε0R4\n0\n<< Pa) and the bubble\nonly experiences a small increase in its radius, find ∆R where R1 = R0 + ∆R. Given\nthat (1 + x)n ≈1 + nx where x ≪1.\n[0.7 point]\n2.8\nWhat must be the magnitude of this charge q in terms of t, ρa, ρs, ε0, R0, Pa in\norder that the bubble will float motionlessly in still air? Calculate also the numerical\nvalue of q. The permittivity of free space ε0 = 8.85 × 10−12 farad/m.\n[1.2 point]",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2011_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "2.2",
+        "question": "numerical value of \\frac{\\rho_i T_i}{\\rho_a T_a} - 1",
+        "answer_value": 0.0001,
+        "answer_unit": "",
+        "quote": "2.2. Using γ = 0.025 Nm−1, R0 = 1.0 cm and Pa = 1.013 × 105 Nm−2, the numerical",
+        "answer_in_statement": true
+      },
+      {
+        "part": "2.3",
+        "question": "minimum numerical value of \\(T_i\\) for bubble to float",
+        "answer_value": 307.1,
+        "answer_unit": "K",
+        "quote": "from 307.1 K to 300 K. The film itself also becomes slightly thicker.)"
+      },
+      {
+        "part": "2.5",
+        "question": "numerical value for minimum velocity \\(u\\) of updraught",
+        "answer_value": 0.36,
+        "answer_unit": "m/s",
+        "quote": "2.5. The numerical value is u ≥0.36 m/s."
+      },
+      {
+        "part": "2.8",
+        "question": "numerical value of charge \\(q\\) for bubble to float motionlessly",
+        "answer_value": 2.56e-07,
+        "answer_unit": "C",
+        "quote": "q ≈256 × 10−9 C ≈256 nC"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2012_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2012,
+    "grade": 12,
+    "topic": "waves",
+    "difficulty": 4,
+    "statement_en": "Problem T1. Focus on sketches (13 points)\nPart A. Ballistics (4.5 points)\nA ball, thrown with an initial speed v0, moves in a homogeneous gravitational field in\nthe x-z plane, where the x-axis is horizontal, and the z-axis is vertical and antiparallel\nto the free fall acceleration g. Neglect the effect of air drag.\ni. (0.8 pts) By adjusting the launching angle for a ball thrown with a fixed initial\nspeed v0 from the origin, targets can be hit within the region given by\nz ≤z0 −kx2.\nYou can use this fact without proving it. Find the constants z0 and k.\nii. (1.2 pts) The launching point can now be freely selected on the ground level z = 0,\nand the launching angle can be adjusted as needed. The aim is to hit the topmost\npoint of a spherical building of radius R (see fig.) with the minimal initial speed v0.\nBouncing off the roof prior to hitting the target is not allowed. Sketch qualitatively\nthe shape of the optimal trajectory of the ball (use the designated box on the answer\nsheet). Note that the marks are given only for the sketch.\niii. (2.5 pts) What is the minimal launching speed vmin needed to hit the topmost\npoint of a spherical building of radius R?\nLa Geode, Parc de la Villette, Paris. Photo: katchooo/flickr.com\nPart B. Air flow around a wing (4 points)\nFor this part of the problem, the following information may be useful. For a flow of\nliquid or gas in a tube along a streamline, p + ρgh + 1\n2ρv2 = const., assuming that the\nvelocity v is much less than the speed of sound. Here ρ is the density, h is the height,\ng is free fall acceleration and p is hydrostatic pressure. Streamlines are defined as the\ntrajectories of fluid particles (assuming that the flow pattern is stationary). Note that\nthe term 1\n2ρv2 is called the dynamic pressure.\nIn the fig. shown below, a cross-section of an aircraft wing is depicted together with\nstreamlines of the air flow around the wing, as seen in the wing’s reference frame.\n\nAssume that (a) the air flow is purely two-dimensional (i.e. that the velocity vectors\nof air lie in the plane of the figure); (b) the streamline pattern is independent of the\naircraft speed; (c) there is no wind; (d) the dynamic pressure is much smaller than the\natmospheric pressure, p0 = 1.0 × 105 Pa.\nYou can use a ruler to take measurements from the fig. on the answer sheet.\ni. (0.8 pts) If the aircraft’s ground speed is v0 = 100 m/s, what is the speed of the\nair, vP , at the point P (marked in the fig.) with respect to the ground?\nii. (1.2 pts) In the case of high relative humidity, as the ground speed of the aircraft\nincreases over a critical value vcrit, a stream of water droplets is created behind the\nwing. The droplets emerge at a certain point Q. Mark the point Q in the fig. on the\nanswer sheet. Explain qualitatively (using formulae and as little text as possible) how\nyou determined the position of Q.\niii.\n(2.0 pts) Estimate the critical speed vcrit using the following data: relative\nhumidity of the air is r = 90%, specific heat capacity of air at constant pressure\ncp = 1.00 × 103 J/kg · K, pressure of saturated water vapour: psa = 2.31 kPa at the\ntemperature of the unperturbed air Ta = 293 K and psb = 2.46 kPa at Tb = 294 K.\nDepending on your approximations, you may also need the specific heat capacity of\nair at constant volume cV = 0.717 × 103 J/kg · K. Note that the relative humidity is\ndefined as the ratio of the vapour pressure to the saturated vapour pressure at the\ngiven temperature. Saturated vapour pressure is defined as the vapour pressure by\nwhich vapour is in equilibrium with the liquid.\nPart C. Magnetic straws (4.5 points)\nConsider a cylindrical tube made of a superconducting material. The length of the\ntube is l and the inner radius is r with l ≫r. The centre of the tube coincides with\nthe origin, and its axis coincides with the z-axis.\nThere is a magnetic flux Φ through the central cross-section of the tube, z = 0,\nx2 +y2 < r2. A superconductor is a material which expels any magnetic field (the field\nis zero inside the material).\n\ni.\n(0.8 pts) Sketch five such magnetic field lines, which pass through the five red\ndots marked on the axial cross-section of the tube, on the designated diagram on the\nanswer sheet.\nii. (1.2 pts) Find the tension force T along the z-axis in the middle of the tube (i.e.\nthe force by which two halves of the tube, z > 0 and z < 0, interact with each other).\niii. (2.5 pts) Consider another tube, identical and parallel to the first one.\nThe second tube has the same magnetic field but in the opposite direction and its\ncentre is placed at y = l, x = z = 0 (so that the tubes form opposite sides of a square).\nDetermine the magnetic interaction force F between the two tubes.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2012_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "i",
+        "question": "Speed of air at point P",
+        "answer_value": 23,
+        "answer_unit": "m/s",
+        "quote": "vP = 23 m/s",
+        "answer_in_statement": true
+      },
+      {
+        "part": "iii",
+        "question": "Estimate the critical speed vcrit",
+        "answer_value": 23,
+        "answer_unit": "m/s",
+        "quote": "Numerical: vcrit ≈23 m/s",
+        "answer_in_statement": true
+      }
+    ]
+  },
+  {
+    "id": "ipho-2013_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2013,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "Data sheet: Table of physical parameters\nSpeed of light in vacuum\nc = 2.998 × 108 m s−1\nPlanck’s constant over 2π\nℏ= 1.055 × 10−34 J s\nGravitational constant\nG = 6.67 × 10−11 m3kg−1s−2\nGravitational acceleration\ng = 9.82 m s−2\nElementary charge\ne = 1.602 × 10−19 C\nElectric permittivity of vacuum\nε0 = 8.854 × 10−12 C2 J−1 m−1\nElectron mass\nme = 9.109 × 10−31 kg\nAvogadro constant\nNA = 6.022 × 1023 mol−1\nBoltzmann constant\nkB = 1.381 × 10−23 J K−1\nStony meteorite, specific heat\ncsm = 1.2 × 103 J kg−1K−1\nStony meteorite, thermal conductivity\nksm = 2.0 W m−1 K−1\nStony meteorite, density\nρsm = 3.3 × 103 kg m−3\nStony meteorite, melting point\nTsm = 1.7 × 103 K\nStony meteorite, specific melting heat\nLsm = 2.6 × 105 J kg−1\nSilver, molar mass\nMAg = 1.079 × 10−1 kg mol−1\nSilver, density\nρAg = 1.049 × 104 kg m−3\nSilver, specific heat capacity\ncAg = 2.40 × 102 J kg−1K−1\nWater, molar mass\nMwa = 1.801 × 10−2 kg mol−1\nWater, density\nρwa = 0.998 × 103 kg m−3\nWater, specific heat capacity\ncwa = 4.181 × 103 J kg−1K−1\nWater, heat of vaporization\nLwa = 2.260 × 106 J kg−1\nWater, boiling temperature\nT100 = 100 ◦C = 373.15 K\nIce, density of glacier\nρice = 0.917 × 103 kg m−3\nSteam, specific heat capacity\ncst = 2.080 × 103 J kg−1 K−1\nEarth, mass of the\nmE = 5.97 × 1024 kg\nEarth, radius of the\nRE = 6.38 × 106 m\nSun, mass of the\nmS = 1.99 × 1030 kg\nSun, radius of the\nRS = 6.96 × 108 m\nAverage Sun-Earth distance\naE = 1.50 × 1011 m\nThe Maribo Meteorite\nIntroduction\nA meteoroid is a small particle (typically smaller than 1 m) from a comet or an asteroid.\nA meteoroid that impacts the ground is called a meteorite.\nOn the night of 17 January 2009 many people near the Baltic Sea saw the glowing trail\nor fireball of a meteoroid falling through the atmosphere of the Earth. In Sweden a\nsurveillance camera recorded a video of the event, see Fig. 1.1(a). From these pictures\nand eyewitness accounts it was possible to narrow down the impact area, and six weeks\nlater a meteorite with the mass 0.025 kg was found in the vicinity of the town Maribo\nin southern Denmark. Measurements on the meteorite, now named Maribo, and its\norbit in the sky showed interesting results. Its speed when entering the atmosphere\nhad been exceptionally high. Its age, 4.567 × 109 year, shows that it had been formed\nshortly after the birth of the solar system. The Maribo meteorite is possibly a part of\nComet Encke.\nThe speed of Maribo\nThe fireball was moving in westerly direction, heading 285◦relative to north, toward\nthe location where the meteorite was subsequently found, as sketched in Fig. 1.1. The\nmeteorite was found at a distance 195 km from the surveillance camera in the direction\n230◦relative to north.\n1.1\nUse this and the data in Fig. 1.1 to calculate the average speed of Maribo in\nthe time interval between frames 155 and 161. The curvature of the Earth and the\ngravitational force on the meteoroid can both be neglected.\n1.3\n\nThrough the atmosphere and melting?\nThe friction from the air on a meteoroid moving in the higher atmosphere depends in\na complicated way on the shape and velocity of the meteoroid, and on the temperature\nand density of the atmosphere. As a reasonable approximation the friction force F in\nthe upper atmosphere is given by the expression F = kρatmAv2, where k is a constant,\nρatm the density of the atmosphere, A the projected cross-section area of the meteorite,\nand v its speed.\nThe following simplifying assumptions are made to analyze the meteoroid: The object\nentering the atmosphere was a sphere of mass mM = 30 kg, radius RM = 0.13 m, tem-\nperature T0 = 200 K, and speed vM = 2.91 × 104 m/s. The density of the atmosphere\nis constant (its value 40 km above the surface of the Earth), ρatm = 4.1 × 10−3 kg/m3,\nand the friction coeﬀicient is k = 0.60.\n1.2a\nEstimate how long time after entering the atmosphere it takes the meteoroid to\nhave its speed reduced by 10 % from vM to 0.90 vM. You can neglect the gravitational\nforce on the meteoroid and assume, that it maintains its mass and shape.\n0.7\n1.2b\nCalculate how many times larger the kinetic energy Ekin of the meteoroid enter-\ning the atmosphere is than the energy Emelt necessary for melting it completely (see\ndata sheet).\n0.3\n(b)\nFrame\nTime\nAzimuth\nAltitude\n155\n1.46 s\n215◦\n19.2◦\n161\n2.28 s\n221◦\n14.7◦\nLanding at M\n230◦\n0.0◦\nFigure 1.1 (a) Azimuth is the clockwise angular position from north in the horizontal\nplane, and altitude is the angular position above the horizon.\nA series of frames\n\nrecorded by the surveillance camera in Sweden, showing the motion of Maribo as a\nfireball on its way down through the atmosphere.\n(b) The data from two frames\nindicating the time, the direction (azimuth) in degrees, as seen by the camera (C), and\nthe height above the horizon (altitude) in degrees. (c) Sketch of the directions of the\npath (magenta arrow) of Maribo relative to north (N) and of the landing site (M) in\nDenmark as seen by the camera (C).\nHeating of Maribo during its fall in the atmosphere\nWhen the stony meteoroid Maribo entered the atmosphere at supersonic speed it\nappeared as a fireball because the surrounding air was glowing. Nevertheless, only\nthe outermost layer of Maribo was heated.\nAssume that Maribo is a homogenous\nsphere with density ρsm, specific heat capacity csm, and thermal conductivity ksm\n(for values see the data sheet). Furthermore, when entering the atmosphere, it had the\ntemperature T0 = 200 K. While falling through the atmosphere its surface temperature\nwas constant Ts = 1000 K due to the air friction, thus gradually heating up the interior.\nAfter falling a time t in the atmosphere, an outer shell of Maribo of thickness x will\nhave been heated to a temperature significantly larger than T0. This thickness can be\nestimated by dimensional analysis as the simple product of powers of the thermody-\nnamic parameters: x ≈tαρβ\nsmcγ\nsmkδ\nsm.\n1.3a\nDetermine by dimensional (unit) analysis the value of the four powers α, β, γ,\nand δ.\n0.6\n1.3b\nCalculate the thickness x after a fall time t = 5 s, and determine the ratio x/RM.\n0.4\nThe age of a meteorite\nThe chemical properties of radioactive elements may be different, so during the crys-\ntallization of the minerals in a given meteorite, some minerals will have a high content\nof a specific radioactive element and others a low content. This difference can be used\nto determine the age of a meteorite by radiometric dating of its radioactive minerals.\nAs a specific example, we study the isotope 87Rb (element no. 37), which decays into\nthe stable isotope 87Sr (element no.\n38) with a half-life of T½ = 4.9 × 1010 year,\nrelative to the stable isotope 86Sr. At the time of crystallization the ratio 87Sr/86Sr\nwas identical for all minerals, while the ratio 87Rb/86Sr was different. As time passes\non, the amount of 87Rb decreases by decay, while consequently the amount of 87Sr\nincreases. As a result, the ratio 87Sr/86Sr will be different today. In Fig. 1.2(a), the\npoints on the horizontal line refer to the ratio 87Rb/86Sr in different minerals at the\ntime, when they are crystallized.\nFigure 1.2 (a) The ratio 87Sr/86Sr in different minerals at the time t = 0 of crys-\ntallization (open circles) and at present time (filled circles). (b) The isochron-line for\nthree different mineral samples taken from a meteorite at present time.\n1.4a\nWrite down the decay scheme for the transformation of 87\n37Rb to 87\n38Sr.\n0.3\n1.4b\nShow that the present-time ratio 87Sr/86Sr plotted versus the present-time ratio\n\n87Rb/86Sr in different mineral samples from the same meteorite forms a straight line,\nthe so-called isochron-line, with slope a(t) =\n(\neλt −1\n)\n. Here t is the time since the\nformation of the minerals, while λ is the decay constant inversely proportional to\nhalf-life T½.\n0.7\n1.4c\nDetermine the age τM of the meteorite using the isochron-line of Fig. 1.2(b). 0.4\nComet Encke, from which Maribo may originate\nIn its orbit around the Sun, the minimum and maximum distances between comet\nEncke and the Sun are amin = 4.95 × 1010 m and amax = 6.16 × 1011 m, respectively.\n1.5\nCalculate the orbital period tEncke of comet Encke.\n0.6\nConsequences of an asteroid impact on Earth\n65 million years ago Earth was hit by a huge asteroid with density ρast = 3.0 ×\n103 kg m−3, radius Rast = 5.0 km, and final speed of vast = 2.5 × 104 m/s. This impact\nresulted in the extermination of most of the life on Earth and the formation of the\nenormous Chicxulub Crater. Assume that an identical asteroid would hit Earth today\nin a completely inelastic collision, and use the fact that the moment of inertia of Earth\nis 0.83 times that for a homogeneous sphere of the same mass and radius. The moment\nof inertia of a homogeneous sphere with mass M and radius R is 2\n5MR2. Neglect any\nchanges in the orbit of the Earth.\n1.6a\nLet the asteroid hit the North Pole.\nFind the maximum change in angular\norientation of the axis of Earth after the impact.\n0.7\n1.6b\nLet the asteroid hit the Equator in a radial impact. Find the change ∆τvrt in\nthe duration of one revolution of Earth after the impact.\n0.7\n1.6c\nLet the asteroid hit the Equator in a tangential impact in the equatorial plane.\nFind the change ∆τtan in the duration of one revolution of Earth after the impact. 0.7\nMaximum impact speed\nConsider a celestial body, gravitationally bound in the solar system, which impacts\nthe surface of Earth with a speed vimp. Initially the effect of the gravitational field of\nthe Earth on the body can be neglected. Disregard the friction in the atmosphere, the\neffect of other celestial bodies, and the rotation of the Earth.\n1.7\nCalculate vmax\nimp , the largest possible value of vimp.\n1.6",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2013_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "1.1",
+        "question": "Calculate average speed of Maribo between frames 155 and 161",
+        "answer_value": 28600,
+        "answer_unit": "m/s",
+        "quote": "2.28 s−1.46 s = 28.6 km/s."
+      },
+      {
+        "part": "1.2a",
+        "question": "Estimate time to reduce speed by 10% from vM",
+        "answer_value": 0.88,
+        "answer_unit": "s",
+        "quote": "vM = 0.88 s."
+      },
+      {
+        "part": "1.2b",
+        "question": "Calculate kinetic energy ratio to melting energy",
+        "answer_value": 210,
+        "answer_unit": "",
+        "quote": "2.1×106 = 2.1 × 102 ≫1.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "1.3b (x)",
+        "question": "Calculate thickness x after 5 s fall time",
+        "answer_value": 0.0016,
+        "answer_unit": "m",
+        "quote": "x(5 s) = 1.6 mm",
+        "answer_in_statement": true
+      },
+      {
+        "part": "1.3b (x/RM)",
+        "question": "Calculate ratio of thickness to radius x/RM",
+        "answer_value": 0.012,
+        "answer_unit": "",
+        "quote": "x/RM = 1.6 mm/130 mm = 0.012.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "1.4c",
+        "question": "Determine age of the meteorite",
+        "answer_value": 3400000000.0,
+        "answer_unit": "year",
+        "quote": "2 = 3.4 × 109 year .",
+        "answer_in_statement": true
+      },
+      {
+        "part": "1.5",
+        "question": "Calculate orbital period of comet Encke",
+        "answer_value": 104000000.0,
+        "answer_unit": "s",
+        "quote": "2 tE = 3.30 year = 1.04 × 108 s.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "1.6a",
+        "question": "Find max change in Earth's axis orientation after impact",
+        "answer_value": 4.27e-08,
+        "answer_unit": "rad",
+        "quote": "tum: tan(∆θ) = Last/LE = 4.27 × 10−8. The axis tilt ∆θ = 4.27 × 10−8 rad (so the"
+      },
+      {
+        "part": "1.6b",
+        "question": "Find change in Earth's rotation period after vertical impact",
+        "answer_value": 6.84e-05,
+        "answer_unit": "s",
+        "quote": "E = 6.84 × 10−5 s."
+      },
+      {
+        "part": "1.6c",
+        "question": "Find change in Earth's rotation period after tangential impact",
+        "answer_value": -0.00362,
+        "answer_unit": "s",
+        "quote": "= −3.62 × 10−3 s."
+      },
+      {
+        "part": "1.7",
+        "question": "Calculate largest possible impact speed on Earth",
+        "answer_value": 72800,
+        "answer_unit": "m/s",
+        "quote": "= 72.8 km/s."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2013_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2013,
+    "grade": 12,
+    "topic": "electro",
+    "difficulty": 4,
+    "statement_en": "Data sheet: Table of physical parameters\nSpeed of light in vacuum\nc = 2.998 × 108 m s−1\nPlanck’s constant over 2π\nℏ= 1.055 × 10−34 J s\nGravitational constant\nG = 6.67 × 10−11 m3 kg−1 s−2\nGravitational acceleration\ng = 9.82 m s−2\nElementary charge\ne = 1.602 × 10−19 C\nElectric permittivity of vacuum\nε0 = 8.854 × 10−12 C2 J−1 m−1\nElectron mass\nme = 9.109 × 10−31 kg\nAvogadro constant\nNA = 6.022 × 1023 mol−1\nBoltzmann constant\nkB = 1.381 × 10−23 J K−1\nStony meteorite, specific heat\ncsm = 1.2 × 103 J kg−1 K−1\nStony meteorite, thermal conductivity\nksm = 2.0 W m−1 K−1\nStony meteorite, density\nρsm = 3.3 × 103 kg m−3\nStony meteorite, melting point\nTsm = 1.7 × 103 K\nStony meteorite, specific melting heat\nLsm = 2.6 × 105 J kg−1\nSilver, molar mass\nMAg = 1.079 × 10−1 kg mol−1\nSilver, density\nρAg = 1.049 × 104 kg m−3\nSilver, specific heat capacity\ncAg = 2.40 × 102 J kg−1 K−1\nWater, molar mass\nMwa = 1.801 × 10−2 kg mol−1\nWater, density\nρwa = 0.998 × 103 kg m−3\nWater, specific heat capacity\ncwa = 4.181 × 103 J kg−1 K−1\nWater, heat of vaporization\nLwa = 2.260 × 106 J kg−1\nWater, boiling temperature\nT100 = 100 ◦C = 373.15 K\nIce, density of glacier\nρice = 0.917 × 103 kg m−3\nSteam, specific heat capacity\ncst = 2.080 × 103 J kg−1 K−1\nEarth, mass of the\nmE = 5.97 × 1024 kg\nEarth, radius of the\nRE = 6.38 × 106 m\nSun, mass of the\nmS = 1.99 × 1030 kg\nSun, radius of the\nRS = 6.96 × 108 m\nAverage Sun-Earth distance\naE = 1.50 × 1011 m\nPlasmonic Steam Generator\nIntroduction\nIn this problem we study an eﬀicient process of steam production that has been demon-\nstrated to work experimentally. An aqueous solution of spherical nanometer-sized sil-\nver spheres (nanoparticles) with only about 1013 particles per liter is illuminated by a\nfocused light beam. A fraction of the light is absorbed by the nanoparticles, which are\nheated up and generate steam locally around them without heating up the entire water\nsolution. The steam is released from the system in the form of escaping steam bubbles.\nNot all details of the process are well understood at present, but the core process is\nknown to be absorption of light through the so-called collective electron oscillations of\nthe metallic nanoparticles. The device is known as a plasmonic steam generator.\nFigure 2.1 (a) A spherical charge-neutral nanoparticle of radius R placed at the\ncenter of the coordinate system. (b) A sphere with a positive homogeneous charge\ndensity ρ (red), and containing a smaller spherical charge-neutral region (0, yellow) of\nradius R1, with its center displaced by xd = xd ex. (c) The sphere with positive charge\n\ndensity ρ of the nanoparticle silver ions is fixed in the center of the coordinate system.\nThe center of the spherical region with negative spherical charge density −ρ (blue) of\nthe electron cloud is displaced by xp, where xp ≪R. (d) An external homogeneous\nelectric field E0 = −E0ex. For time-dependent E0, the electron cloud moves with\nvelocity v = dxp/dt. (e) The rectangular vessel (h × h × a) containing the aqueous\nsolution of nanoparticles illuminated by monochromatic light propagating along the\nz-axis with angular frequency ωp and intensity S.\nA single spherical silver nanoparticle\nThroughout this problem we consider a spherical silver nanoparticle of radius R =\n10,0 nm and with its center fixed at the origin of the coordinate system, see Fig.\n2.1(a). All motions, forces and driving fields are parallel to the horizontal x-axis (with\nunit vector ex). The nanoparticle contains free (conduction) electrons moving within\nthe whole nanoparticle volume without being bound to any silver atom. Each silver\natom is a positive ion that has donated one such free electron.\n2.1\nFind the following quantities: The volume V and mass M of the nanoparticle, the\nnumber N and charge density ρ of silver ions in the particle, and for the free electrons\ntheir concentration n, their total charge Q, and their total mass m0.\n0.7\nThe electric field in a charge-neutral region inside a charged sphere\nFor the rest of the problem assume that the relative dielectric permittivity of all mate-\nrials is ε = 1. Inside a charged sphere of homogeneous charge density ρ and radius R\nis created a small spherical charge-neutral region of radius R1 by adding the opposite\ncharge density −ρ, with its center displaced by xd = xd ex from the center of the\nR-sphere, see Fig. 2.1(b).\n2.2\nShow that the electric field inside the charge-neutral region is homogenous of the\nform E = A (ρ/ε0) xd, and determine the pre-factor A.\n1.2\nThe restoring force on the displaced electron cloud\nIn the following, we study the collective motion of the free electrons, and therefore\nmodel them as a single negatively charged sphere of homogeneous charge density −ρ\nwith a center position xp, which can move along the x-axis relative to the center of\nthe positively charged sphere (silver ions) fixed at the origin of the coordinate system,\nsee Fig. 2.1(c). Assume that an external force F ext displaces the electron cloud to a\nnew equilibrium position xp = xp ex with |xp| ≪R. Except for tiny net charges at\nopposite ends of the nanoparticle, most of its interior remains charge-neutral.\n2.3\nExpress in terms of xp and n the following two quantities: The restoring force\nF exerted on the electron cloud and the work Wel done on the electron cloud during\ndisplacement.\n1.0\nThe spherical silver nanoparticle in an external constant electric field\nA nanoparticle is placed in vacuum and influenced by an external force F ext due to\nan applied static homogeneous electric field E0 = −E0ex, which displaces the electron\ncloud the small distance |xp|, where |xp| ≪R.\n2.4\nFind the displacement xp of the electron cloud in terms of E0 and n, and deter-\nmine the amount −∆Q of electron charge displaced through the yz-plane at the center\nof the nanoparticle in terms of n, R and xp.\n0.6\nThe equivalent capacitance and inductance of the silver nanoparticle\nFor both a constant and a time-dependent field E0, the nanoparticle can be modeled\nas an equivalent electric circuit. The equivalent capacitance can be found by relating\nthe work Wel, done on the separation of charges ∆Q, to the energy of a capacitor,\ncarrying charge ±∆Q. The charge separation will cause a certain equivalent voltage\nV0 across the equivalent capacitor.\n2.5a\nExpress the systems equivalent capacitance C in terms of ε0 and R, and find its\nvalue.\n0.7\n\n2.5b\nFor this capacitance, determine in terms of E0 and R the equivalent voltage V0\nthat should be connected to the equivalent capacitor in order to accumulate the charge\n∆Q.\n0.4\nFor a time-dependent field E0, the electron cloud moves with velocity v = v ex, Fig.\n2.1(d). It has the kinetic energy Wkin and forms an electric current I flowing through\nthe fixed yz-plane. The kinetic energy of the electron cloud can be attributed to the\nenergy of an equivalent inductor of inductance L carrying the current I.\n2.6a\nExpress both Wkin and I in terms of the velocity v.\n0.7\n2.6b\nExpress the equivalent inductance L in terms of particle radius R, the electron\ncharge e and mass me, the electron concentration n, and calculate its value.\n0.5\nThe plasmon resonance of the silver nanoparticle\nFrom the above analysis it follows that the motion, arising from displacing the electron\ncloud from its equilibrium position and then releasing it, can be modeled by an ideal\nLC-circuit oscillating at resonance.\nThis dynamical mode of the electron cloud is\nknown as the plasmon resonance, which oscillates at the so-called angular plasmon\nfrequency ωp.\n2.7a\nFind an expression for the angular plasmon frequency ωp of the electron cloud in\nterms of the electron charge e and mass me, the electron density n, and the permittivity\nε0.\n0.5\n2.7b\nCalculate ωp in rad/s and the wavelength λp in nm of light in vacuum having\nangular frequency ω = ωp.\n0.4\nThe silver nanoparticle illuminated with light at the plasmon frequency\nIn the rest of the problem, the nanoparticle is illuminated by monochromatic light\nat the angular plasmon frequency ωp with the incident intensity S =\n1\n2cε0E2\n0 =\n1.00 MW m−2. As the wavelength is large, λp ≫R, the nanoparticle can be considered\nas being placed in a homogeneous harmonically oscillating field E0 = −E0 cos(ωpt) ex.\nDriven by E0, the center xp(t) of the electron cloud oscillates at the same frequency\nwith velocity v = dxp/dt and constant amplitude x0. This oscillating electron motion\nleads to absorption of light. The energy captured by the particle is either converted\ninto Joule heating inside the particle or re-emitted by the particle as scattered light.\nJoule heating is caused by random inelastic collisions, where any given free electron\nonce in a while hits a silver ion and loses its total kinetic energy, which is converted\ninto vibrations of the silver ions (heat). The average time between the collisions is\nτ ≫1/ωp, where for silver nanoparticle we use τ = 5.24 × 10−15 s.\n2.8a\nFind an expression for the time-averaged Joule heating power Pheat in the\nnanoparticle as well as the time-averaged current squared ⟨I2⟩, which includes ex-\nplicitly the time-averaged velocity squared ⟨v2⟩of the electron cloud.\n1.0\n2.8b\nFind an expression for the equivalent ohmic resistance Rheat in an equivalent\nresistor-model of the nanoparticle having the Joule heating power Pheat due to the\nelectron cloud current I. Calculate the numerical value of Rheat.\n1.0\nThe incident light beam loses some time-averaged power Pscat by scattering on the\noscillating electron cloud (re-emission). Pscat depends on the scattering source ampli-\ntude x0, charge Q, angular frequency ωp and properties of the light (the speed of light\nc and permittivity ε0 in vacuum). In terms of these four variables, Pscat is given by\nPscat = Q2x2\n0ω4\np\n12πε0c3 .\n2.9\nBy use of Pscat, find an expression of the equivalent scattering resistance Rscat (in\nanalogy with Rheat) in an equivalent resistor-model, and calculate its value.\n1.0\nThe above equivalent circuit elements are combined into an LCR series circuit model of\nthe silver nanoparticle, which is driven by a harmonically oscillating equivalent voltage\nV = V0 cos(ωpt) determined by the electric field E0 of the incident light.\n\n2.10a\nDerive expressions for the time-averaged power losses Pheat and Pscat involving\nthe amplitude E0 of the electric field in the incident light at the plasmon resonance\nω = ωp.\n1.2\n2.10b\nCalculate the numerical value of E0, Pheat, and Pscat.\n0.3\nSteam generation by light\nAn aqueous solution of silver nanoparticles is prepared with a concentration nnp =\n7.3×1015 m−3. It is placed inside a rectangular transparent vessel of size h×h×a = 10×\n10×1.0 cm3 and illuminated by light at the plasmon frequency with the same intensity\nS = 1.00 MW m−2 at normal incidence as above, see Fig. 2.1(e). The temperature of\nthe water is Twa = 20 ◦C and we assume, in fair agreement with observations, that in\nsteady state all Joule heating of the nanoparticle goes to the production of steam of\ntemperature Tst = 110 ◦C, without raising the temperature of the water.\nThe thermodynamic eﬀiciency η of the plasmonic steam generator is defined by the\npower ratio η = Pst/Ptot, where Pst is the power going into the production of steam\nin the entire vessel, while Ptot is the total power of the incoming light that enters the\nvessel.\nMost of the time any given nanoparticle is surrounded by steam instead of water, and\nit can thus be described as being in vacuum.\n2.11a\nCalculate the total mass per second µst of steam produced by the plasmonic\nsteam generator during illumination by light at the plasmon frequency and intensity\nS.\n0.6\n2.11b\nCalculate the numerical value of the thermodynamic eﬀiciency η of the plas-\nmonic steam generator.\n0.2",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2013_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "2.1 (V)",
+        "question": "Volume of the nanoparticle",
+        "answer_value": 4.19e-24,
+        "answer_unit": "m^3",
+        "quote": "3πR3 = 4.19 × 10−24 m3."
+      },
+      {
+        "part": "2.1 (M)",
+        "question": "Mass of the nanoparticle",
+        "answer_value": 4.39e-20,
+        "answer_unit": "kg",
+        "quote": "Mass of the nanoparticle: M = V ρAg = 4.39 × 10−20 kg ."
+      },
+      {
+        "part": "2.1 (N)",
+        "question": "Number of ions in the nanoparticle",
+        "answer_value": 245000.0,
+        "answer_unit": "",
+        "quote": "MAg = 2.45 × 105."
+      },
+      {
+        "part": "2.1 (\\rho)",
+        "question": "Charge density of silver ions in the particle",
+        "answer_value": 9380000000.0,
+        "answer_unit": "C/m^3",
+        "quote": "V = 9.38 × 109 C m−3 , charge density ρ = en."
+      },
+      {
+        "part": "2.1 (n)",
+        "question": "Concentration of free electrons",
+        "answer_value": 5.85e+28,
+        "answer_unit": "1/m^3",
+        "quote": "V = 5.85 × 1028 m−3."
+      },
+      {
+        "part": "2.1 (Q)",
+        "question": "Total charge of free electrons",
+        "answer_value": 3.93e-14,
+        "answer_unit": "C",
+        "quote": "Total charge of free electrons Q = eN = 3.93 × 10−14 C."
+      },
+      {
+        "part": "2.1 (m_0)",
+        "question": "Total mass of free electrons",
+        "answer_value": 2.23e-25,
+        "answer_unit": "kg",
+        "quote": "Total mass of free electrons m0 = meN = 2.23 × 10−25 kg."
+      },
+      {
+        "part": "2.5a",
+        "question": "Equivalent capacitance of the nanoparticle",
+        "answer_value": 6.26e-19,
+        "answer_unit": "F",
+        "quote": "4ε0πR = 6.26 × 10−19 F."
+      },
+      {
+        "part": "2.6b",
+        "question": "Equivalent inductance of the nanoparticle",
+        "answer_value": 2.57e-14,
+        "answer_unit": "H",
+        "quote": "3πRne2 = 2.57 × 10−14 H."
+      },
+      {
+        "part": "2.7b (\\omega_p)",
+        "question": "Angular plasmon frequency in rad/s",
+        "answer_value": 7880000000000000.0,
+        "answer_unit": "rad/s",
+        "quote": "ωp = 7.88 × 1015 rad/s, for light with angular frequency ω = ωp the wavelength is"
+      },
+      {
+        "part": "2.7b (\\lambda_p)",
+        "question": "Wavelength of light at plasmon frequency in nm",
+        "answer_value": 239,
+        "answer_unit": "nm",
+        "quote": "λp = 2πc/ωp = 239 nm."
+      },
+      {
+        "part": "2.8b",
+        "question": "Equivalent ohmic resistance of nanoparticle",
+        "answer_value": 2.46,
+        "answer_unit": "ohm",
+        "quote": "3πne2Rτ = 2.46 Ω."
+      },
+      {
+        "part": "2.9",
+        "question": "Equivalent scattering resistance",
+        "answer_value": 2.45,
+        "answer_unit": "ohm",
+        "quote": "27πε0c3 = 2.45 Ω."
+      },
+      {
+        "part": "2.10b (E_0)",
+        "question": "Electric field amplitude of incident light",
+        "answer_value": 27400,
+        "answer_unit": "V/m",
+        "quote": "2S/(ε0c) = 27.4 kV/m, we calculate"
+      },
+      {
+        "part": "2.10b (P_{heat})",
+        "question": "Time-averaged Joule heating power",
+        "answer_value": 6.82e-09,
+        "answer_unit": "W",
+        "quote": "Pheat = 6.82 nW and Pscat = 6.81 nW."
+      },
+      {
+        "part": "2.10b (P_{scat})",
+        "question": "Time-averaged scattered power",
+        "answer_value": 6.81e-09,
+        "answer_unit": "W",
+        "quote": "Pheat = 6.82 nW and Pscat = 6.81 nW."
+      },
+      {
+        "part": "2.11a",
+        "question": "Mass of steam produced per second",
+        "answer_value": 0.0019,
+        "answer_unit": "kg/s",
+        "quote": "Ltot = 1.90 × 10−3 kg s−1.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "2.11b",
+        "question": "Thermodynamic efficiency of steam generator",
+        "answer_value": 0.498,
+        "answer_unit": "",
+        "quote": "10.0 kW = 0.498."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2013_t3",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2013,
+    "grade": 12,
+    "topic": "mechanics",
+    "difficulty": 4,
+    "statement_en": "Data sheet: Table of physical parameters\nSpeed of light in vacuum\nc = 2.998 × 108 m s−1\nPlanck’s constant over 2π\nℏ= 1.055 × 10−34 J s\nGravitational constant\nG = 6.67 × 10−11 m3kg−1s−2\nGravitational acceleration\ng = 9.82 m s−2\nElementary charge\ne = 1.602 × 10−19 C\nElectric permittivity of vacuum\nε0 = 8.854 × 10−12 C2 J−1 m−1\nElectron mass\nme = 9.109 × 10−31 kg\nAvogadro constant\nNA = 6.022 × 1023 mol−1\nBoltzmann constant\nkB = 1.381 × 10−23 J K−1\nStony meteorite, specific heat\ncsm = 1.2 × 103 J kg−1K−1\nStony meteorite, thermal conductivity\nksm = 2.0 W m−1 K−1\nStony meteorite, density\nρsm = 3.3 × 103 kg m−3\nStony meteorite, melting point\nTsm = 1.7 × 103 K\nStony meteorite, specific melting heat\nLsm = 2.6 × 105 J kg−1\nSilver, molar mass\nMAg = 1.079 × 10−1 kg mol−1\nSilver, density\nρAg = 1.049 × 104 kg m−3\nSilver, specific heat capacity\ncAg = 2.40 × 102 J kg−1K−1\nWater, molar mass\nMwa = 1.801 × 10−2 kg mol−1\nWater, density\nρwa = 0.998 × 103 kg m−3\nWater, specific heat capacity\ncwa = 4.181 × 103 J kg−1K−1\nWater, heat of vaporization\nLwa = 2.260 × 106 J kg−1\nWater, boiling temperature\nT100 = 100 ◦C = 373.15 K\nIce, density of glacier\nρice = 0.917 × 103 kg m−3\nSteam, specific heat capacity\ncst = 2.080 × 103 J kg−1 K−1\nEarth, mass of the\nmE = 5.97 × 1024 kg\nEarth, radius of the\nRE = 6.38 × 106 m\nSun, mass of the\nmS = 1.99 × 1030 kg\nSun, radius of the\nRS = 6.96 × 108 m\nAverage Sun-Earth distance\naE = 1.50 × 1011 m\nThe Greenlandic Ice Sheet\nIntroduction\nThis problem deals with the physics of the Greenlandic ice sheet, the second largest\nglacier in the world, Fig. 3.1(a). As an idealization, Greenland is modeled as a rect-\nangular island of width 2L and length 5L with the ground at sea level and completely\ncovered by incompressible ice (constant density ρice), see Fig. 3.1(b). The height pro-\nfile H(x) of the ice sheet does not depend on the y-coordinate and it increases from\nzero at the coasts x = ±L to a maximum height Hm along the middle north-south axis\n(the y-axis), known as the ice divide, see Fig. 3.1(c).\n\nFigure 3.1 (a) A map of Greenland showing the extent of the ice sheet (white), the\nice-free, coastal regions (green), and the surrounding ocean (blue). (b) The crude\nmodel of the Greenlandic ice sheet as covering a rectangular area in the xy-plane with\nside lengths 2L and 5L. The ice divide, the line of maximum ice sheet height Hm runs\nalong the y-axis. (c) A vertical cut (xz-plane) through the ice sheet showing the height\nprofile H(x) (blue line). H(x) is independent of the y-coordinate for 0 < y < 5L, while\nit drops abruptly to zero at y = 0 and y = 5L. The z-axis marks the position of the ice\ndivide. For clarity, the vertical dimensions are expanded compared to the horizontal\ndimensions. The density ρice of ice is constant.\nTwo useful formulas\nIn this problem you can make use of the integral:\n∫1\n0\n√\n1 −x dx = 2\n3\nand the approximation (1 + x)a ≈1 + ax, valid for |ax| ≪1.\nThe height profile of the ice sheet\nOn short time scales the glacier is an incompressible hydrostatic system with fixed\nheight profile H(x).\n3.1\nWrite down an expression for the pressure p(x, z) inside the ice sheet as a function\nof vertical height z above the ground and distance x from the ice divide. Neglect the\natmospheric pressure.\n0.3\nConsider a given vertical slab of the ice sheet in equilibrium, covering a small horizontal\nbase area ∆x ∆y between x and x + ∆x, see the red dashed lines in Fig. 3.1(c). The\nsize of ∆y does not matter.\nThe net horizontal force component ∆F on the two\nvertical sides of the slab, arising from the difference in height on the center-side versus\n\nthe coastal-side of the slab, is balanced by a friction force ∆F = Sb ∆x ∆y from the\nground on the base area ∆x ∆y, where Sb = 100 kPa.\n3.2a\nFor a given value of x, show that in the limit ∆x →0, Sb = kH dH/dx, and\ndetermine k\n0.9\n3.2b\nDetermine an expression for the height profile H(x) in terms of ρice, g, L, Sb\nand distance x from the divide. The result will show, that the maximum glacier height\nHm scales with the half-width L as Hm ∝L1/2.\n0.8\n3.2c\nDetermine the exponent γ with which the total volume Vice of the ice sheet scales\nwith the area A of the rectangular island, Vice ∝Aγ.\n0.5\nA dynamical ice sheet\nOn longer time scale, the ice is a viscous incompressible fluid, which by gravity flows\nfrom the center part to the coast. In this model, the ice maintains its height profile\nH(x) in a steady state, where accumulation of ice due to snow fall in the central region\nis balanced by melting at the coast. In addition to the ice sheet geometry of Fig. 3.1(b)\nand (c) make the following model assumptions:\n1)\nIce flows in the xz-plane away from the ice divide (the y-axis).\n2)\nThe accumulation rate c (m/year) in the central region is a constant.\n3)\nIce can only leave the glacier by melting near the coasts at x = ±L.\n4)\nThe horizontal (x-)component vx(x) = dx/dt of the ice-flow velocity is inde-\npendent of z.\n5)\nThe vertical (z-)component vz(z) = dz/dt of the ice-flow velocity is indepen-\ndent of x.\nConsider only the central region |x| ≪L close to the middle of the ice sheet, where\nheight variations of the ice sheet are very small and can be neglected altogether, i.e.\nH(x) ≈Hm.\n3.3\nUse mass conservation to find an expression for the horizontal ice-flow velocity\nvx(x) in terms of c, x, and Hm.\n0.6\nFrom the assumption of incompressibility, i.e. the constant density ρice of the ice, it\nfollows that mass conservation implies the following restriction on the ice flow velocity\ncomponents\ndvx\ndx + dvz\ndz = 0.\n3.4\nWrite down an expression for the z dependence of the vertical component vz(z)\nof the ice-flow velocity.\n0.6\nA small ice particle with the initial surface position (xi, Hm) will, as time passes, flow\nas part of the ice sheet along a flow trajectory z(x) in the vertical xz-plane.\n3.5\nDerive an expression for such a flow trajectory z(x).\n0.9\nAge and climate indicators in the dynamical ice sheet\nBased on the ice-flow velocity components vx(x) and vz(z), one can estimate the age\nτ(z) of the ice in a specific depth Hm −z from the surface of the ice sheet.\n3.6\nFind an expression for the age τ(z) of the ice as a function of height z above\nground, right at the ice divide x = 0.\n1.0\nAn ice core drilled in the interior of the Greenland ice sheet will penetrate through\nlayers of snow from the past, and the ice core can be analyzed to reveal past climate\nchanges. One of the best indicators is the so-called δ18O, defined as\nδ18O = Rice −Rref\nRref\n1000 ‰,\n\nwhere R = [18O]/[16O] denotes the relative abundance of the two stable isotopes 18O\nand 16O of oxygen. The reference Rref is based on the isotopic composition of the\noceans around Equator.\nFigure 3.2 (a) Observed relationship between δ18O in snow versus the mean annual\nsurface temperature T.\n(b) Measurements of δ18O versus depth Hm −z from the\nsurface, taken from an ice core drilled from surface to bedrock at a specific place along\nthe Greenlandic ice divide where Hm = 3060 m.\nObservations from the Greenland ice sheet show that δ18O in the snow varies approx-\nimately linearly with temperature, Fig. 3.2(a). Assuming that this has always been\nthe case, δ18O retrieved from an ice core at depth Hm −z leads to an estimate of the\ntemperature T near Greenland at the age τ(z).\nMeasurements of δ18O in a 3060 m long Greenlandic ice core show an abrupt change\nin δ18O at a depth of 1492 m, Fig.\n3.2(b), marking the end of the last ice age.\nThe ice age began 120,000 years ago, corresponding to a depth of 3040 m, and the\ncurrent interglacial age began 11,700 years ago, corresponding to a depth of 1492 m.\nAssume that these two periods can be described by two different accumulation rates,\ncia (ice age) and cig (interglacial age), respectively. You can assume Hm to be constant\nthroughout these 120,000 years.\n3.7a\nDetermine the accumulation rates cia and cig.\n0.8\n3.7b\nUse the data in Fig. 3.2 to find the temperature change at the transition from\nthe ice age to the interglacial age.\n0.2\nSea level rise from melting of the Greenland ice sheet\nA complete melting of the Greenlandic ice sheet will cause a sea level rise in the global\nocean. As a crude estimate of this sea level rise, one may simply consider a uniform\nrise throughout a global ocean with constant area AO = 3.61 × 1014 m2.\n3.8\nCalculate the average global sea level rise, which would result from a complete\nmelting of the Greenlandic ice sheet, given its present area of AG = 1.71×1012 m2 and\nSb = 100 kPa.\n0.6\nThe massive Greenland ice sheet exerts a gravitational pull on the surrounding ocean.\nIf the ice sheet melts, this local high tide is lost and the sea level will drop close to\nGreenland, an effect which partially counteracts the sea level rise calculated above.\nTo estimate the magnitude of this gravitational pull on the water, the Greenlandic ice\nsheet is now modeled as a point mass located at the ground level and having the total\nmass of the Greenlandic ice sheet. Copenhagen lies at a distance of 3500 km along the\nEarth surface from the center of the point mass. One may consider the Earth, without\nthe point mass, to be spherically symmetric and having a global ocean spread out over\nthe entire surface of the Earth of area AE = 5.10 × 1014 m2. All effects of rotation of\nthe Earth may be neglected.\n3.9\nWithin this model, determine the difference hCPH −hOPP between sea levels in\n\nCopenhagen (hCPH) and diametrically opposite to Greenland (hOPP).\n1.8",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2013_Q3_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "3.7a (cig)",
+        "question": "Accumulation rate cig for interglacial period",
+        "answer_value": 0.1749,
+        "answer_unit": "m/year",
+        "quote": "= 0.1749 m/year."
+      },
+      {
+        "part": "3.7a (cia)",
+        "question": "Accumulation rate cia for ice age",
+        "answer_value": 0.1232,
+        "answer_unit": "m/year",
+        "quote": "Isolating form this equation leads to cia = 0.1232, i.e. far less precipitation than now."
+      },
+      {
+        "part": "3.7b",
+        "question": "Temperature change at ice age to interglacial transition",
+        "answer_value": 12,
+        "answer_unit": "degC",
+        "quote": "off from figure 3.2a, T then changes from −40 ◦C to −28 ◦C. This gives ∆T ≈12 ◦C.",
+        "answer_in_statement": true
+      },
+      {
+        "part": "3.8",
+        "question": "Average global sea level rise from melting",
+        "answer_value": 8.79,
+        "answer_unit": "m",
+        "quote": "= 8.79 m."
+      },
+      {
+        "part": "3.9",
+        "question": "Sea level difference between Copenhagen and opposite Greenland",
+        "answer_value": 4.56,
+        "answer_unit": "m",
+        "quote": "above, we obtain again hCPH −hOPP ≈4.56. Note that this solution strategy neces-"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2014_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2014,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "Problem 1 (9 points)\nThis problem consists of three independent parts.\nPart A (3 points)\nA small puck of mass m is carefully placed onto the\ninner surface of the thin hollow thin cylinder of mass\nM and of radius R. Initially, the cylinder rests on\nthe horizontal plane and the puck is located at the\nheight R above the plane as shown in the figure on\nthe left. Find the interaction force F between the\npuck and the cylinder at the moment when the puck\npasses the lowest point of its trajectory.\nAssume\nthat the friction between the puck and the inner\nsurface of the cylinder is absent, and the cylinder\nmoves on the plane without slipping. The free fall\nacceleration is g.\nPart B (3 points)\nA bubble of radius r = 5.00 cm, containing a diatomic ideal gas, has the soap film of\nthickness h = 10.0 µm and is placed in vacuum. The soap film has the surface tension\nσ = 4.00 · 10−2 N\nm and the density ρ = 1.10\ng\ncm3 . 1) Find formula for the molar heat\ncapacity of the gas in the bubble for such a process when the gas is heated so slowly\nthat the bubble remains in a mechanical equilibrium and evaluate it; 2) Find formula\nfor the frequency ω of the small radial oscillations of the bubble and evaluate it under\nthe assumption that the heat capacity of the soap film is much greater than the heat\ncapacity of the gas in the bubble. Assume that the thermal equilibrium inside the\nbubble is reached much faster than the period of oscillations.\nHint: Laplace showed that there is pressure difference between inside and outside of\na curved surface, caused by surface tension of the interface between liquid and gas, so\nthat ∆p = 2σ\nr .\nPart C (3 points)\nInitially, a switch S is unshorted in the circuit shown\nin the figure on the right, a capacitor of capacitance\n2C carries the electric charge q0, a capacitor of ca-\npacitance C is uncharged, and there are no electric\ncurrents in both coils of inductance L and 2L, re-\nspectively. The capacitor starts to discharge and at\nthe moment when the current in the coils reaches its\nmaximum value, the switch S is instantly shorted.\nFind the maximum current Imax through the switch\nS thereafter.",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2014_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "B (C)",
+        "question": "molar heat capacity of the gas in the bubble",
+        "answer_value": 33.2,
+        "answer_unit": "J/mole/K",
+        "quote": "2R = 4R = 33.2"
+      },
+      {
+        "part": "B (\\omega)",
+        "question": "frequency of small radial oscillations of the bubble",
+        "answer_value": 108,
+        "answer_unit": "s^-1",
+        "quote": "ρhr2 = 108 s−1."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2014_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2014,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "Problem 2. Van der Waals equation of state (11 points)\nIn a well-known model of an ideal gas, whose equation of state obeys the Clapeyron-\nMendeleev law, the following important physical effects are neglected. First, molecules\nof a real gas have a finite size and, secondly, they interact with one another. In all\nparts of this problem one mole of water is considered.\nPart A. Non-ideal gas equation of state (2 points)\nTaking into account the finite size of the molecules, the gaseous equation of state takes\nthe form\nP(V −b) = RT,\n(1)\nwhere P, V, T stands for the gas pressure, its volume per mole and temperature, re-\nspectively, R denotes the universal gas constant, and b is a specific constant extracting\nsome volume.\nA1 Estimate b and express it in terms of the diameter of the molecules d. (0.3 points)\nWith account of intermolecular attraction forces, van der Waals proposed the following\nequation of state that neatly describes both the gaseous and liquid states of matter\n(\nP + a\nV 2\n)\n(V −b) = RT.\n(2)\nwhere a is another specific constant.\nAt temperatures T below a certain critical value Tc the isotherm of equation (2) is\nwell represented by a non-monotonic curve 1 shown in Figure 1 which is then called\nvan der Waals isotherm. In the same figure curve 2 shows the isotherm of an ideal gas\nat the same temperature. A real isotherm differs from the van der Waals isotherm by\na straight segment AB drawn at some constant pressure PLG. This straight segment\nis located between the volumes VL and VG, and corresponds to the equilibrium of\nthe liquid phase (indicated by L) and the gaseous phase (referred to by G). From\nthe second law of thermodynamics J. Maxwell showed that the pressure PLG must be\nchosen such that the areas I and II shown in Figure 1 must be equal.\nFigure 1. Van der Waals isotherm of\ngas/liquid (curve 1) and the isotherm of\nan ideal gas (curve 2).\nFigure 2. Several isotherms for van\nder Waals equation of state.\nWith increasing temperature the straight segment AB on the isotherm shrinks to\na single point when the temperature and the pressure reaches some values Tc and\nPLG = Pc, respectively.\nThe parameters Pc and Tc are called critical and can be\nmeasured experimentally with high degree of accuracy.\nA2 Express the van der Waals constants a and b in terms of Tc and Pc. (1.3 points)\nA3 For water Tc = 647 K and Pc = 2.2 · 107 Pa. Calculate aw and bw for water. (0.2\npoints)\nA4 Estimate the diameter of water molecules dw. (0.2 points)\n\nPart B. Properties of gas and liquid (6 points)\nThis part of the problem deals with the properties of water in the gaseous and liquid\nstates at temperature T = 100 ◦C. The saturated vapor pressure at this temperature is\nknown to be pLG = p0 = 1.0·105 Pa, and the molar mass of water is µ = 1.8·10−2\nkg\nmole.\nGaseous state\nIt is reasonable to assume that the inequality VG ≫b is valid for the description of\nwater properties in a gaseous state.\nB1 Derive the formula for the volume VG and express it in terms of R, T, p0, and a.\n(0.8 points)\nAlmost the same volume VG0 can be approximately evaluated using the ideal gas law.\nB2 Evaluate in percentage the relative decrease in the gas volume due to intermolecular\nforces, ∆VG\nVG0 = VG0−VG\nVG0\n. (0.3 points)\nIf the system volume is reduced below VG, the gas starts to condense. However, thor-\noughly purified gas can remain in a mechanically metastable state (called supercooled\nvapor) until its volume reaches a certain value VG min.\nThe condition of mechanical stability of supercooled gas at constant temperature is\nwritten as: dP\ndV < 0.\nB3 Find and evaluate how many times the volume of water vapor can be reduced and\nstill remains in a metastable state. In other words, what is VG/VG min? (0.7 points)\nLiquid state\nFor the van der Waals’ description of water in a liquid state it is reasonable to assume\nthat the following inequality holds P ≪a/V 2.\nB4 Express the volume of liquid water VL in terms of a, b, R, and T. (1.0 points)\nAssuming that bRT ≪a, find the following characteristics of water. Do not be sur-\nprised if some of the data evaluated do not coincide with the well-known tabulated\nvalues!\nB5 Express the liquid water density ρL in some of the terms of µ, a, b, R and evaluate\nit. (0.5 points)\nB6 Express the volume thermal expansion coeﬀicient α =\n1\nVL\n∆VL\n∆T in terms of a, b, R,\nand evaluate it. (0.6 points)\nB7 Express the specific heat of water vaporization L in terms of µ, a, b, R and evaluate\nit. (1.1 points)\nB8 Considering the monomolecular layer of water, estimate the surface tension σ of\nwater. (1.2 points)\nPart C. Liquid-gas system (3 points)\nFrom Maxwell’s rule (equalities of areas, by applying trivial integration) and the van\nder Waals’ equation of state together with the approximations made in Part B, it can\nbe shown that the saturated vapor pressure pLG depends on temperature T as follows\nln pLG = A + B\nT ,\n(3)\nwhere A and B are some constants, that can be expressed in terms of a and b as\nA = ln\n( a\nb2\n)\n−1 ; B = −a\nbR.\n\nW. Thomson showed that the pressure of saturated vapor\ndepends on the curvature of the liquid surface. Consider a\nliquid that does not wet the material of a capillary (contact\nangle 180◦). When the capillary is immersed into the liquid,\nthe liquid in the capillary drops to a certain level because of\nthe surface tension (see Figure 3).\nC1 Find a small change in pressure ∆pT of the saturated\nvapor over the curved surface of liquid and express it in terms\nof the vapor density ρs, the liquid density ρL, the surface\ntension σ and the radius of surface curvature r. (1.3 points)\nFigure 3. Capillary\nimmersed in a liquid\nthat does not wet its\nmaterial\nMetastable states, considered in part B3, are widely used in real experimental setups,\nsuch as the cloud chamber designed for registration of elementary particles. They also\noccur in natural phenomena such as the formation of morning dew. Supercooled vapor\nis subject to condensation by forming liquid droplets. Very small droplets evaporate\nquickly but large enough ones can still grow.\nC2 Suppose that at the evening temperature of te = 20 ◦C the water vapor in the\nair was saturated, but in the morning the ambient temperature has fallen by a small\namount of ∆t = 5.0 ◦C. Assuming that the vapor pressure has remained unchanged,\nestimate the minimum radius of droplets that can grow. Use the tabulated value of\nwater surface tension σ = 7.3 · 10−2 N/m. (1.7 points)",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2014_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "A3 (a)",
+        "question": "Calculate aw for water",
+        "answer_value": 0.56,
+        "answer_unit": "m^6*Pa/mole^2",
+        "quote": "aw = 0.56 m6 · Pa"
+      },
+      {
+        "part": "A3 (b)",
+        "question": "Calculate bw for water",
+        "answer_value": 3.1e-05,
+        "answer_unit": "m^3/mole",
+        "quote": "bw = 3.1 · 10−5 m3"
+      },
+      {
+        "part": "A4",
+        "question": "Estimate the diameter of water molecules dw",
+        "answer_value": 3.7e-10,
+        "answer_unit": "m",
+        "quote": "= 3.7 · 10−10 m ≈4 · 10−10 m."
+      },
+      {
+        "part": "B2",
+        "question": "Evaluate relative decrease in gas volume due to intermolecular forces",
+        "answer_value": 0.58,
+        "answer_unit": "%",
+        "quote": "R2T 2 = 0.58%."
+      },
+      {
+        "part": "B3",
+        "question": "Find how many times vapor volume can be reduced and remain metastable",
+        "answer_value": 86,
+        "answer_unit": "",
+        "quote": "= 86."
+      },
+      {
+        "part": "B5",
+        "question": "Evaluate liquid water density ρL",
+        "answer_value": 580,
+        "answer_unit": "kg/m^3",
+        "quote": "b = 5.8 · 102 kg"
+      },
+      {
+        "part": "B6",
+        "question": "Evaluate volume thermal expansion coefficient α",
+        "answer_value": 0.00046,
+        "answer_unit": "K^-1",
+        "quote": "a = 4.6 · 10−4 K−1."
+      },
+      {
+        "part": "B8",
+        "question": "Estimate surface tension σ of water",
+        "answer_value": 0.0012,
+        "answer_unit": "N/m",
+        "quote": "2b2 dw = 0.12 · 10−2 N",
+        "answer_in_statement": true
+      },
+      {
+        "part": "C2",
+        "question": "Estimate minimum radius of droplets that can grow",
+        "answer_value": 1.5e-08,
+        "answer_unit": "m",
+        "quote": "= 1.5 · 10−8 m."
+      }
+    ]
+  },
+  {
+    "id": "ipho-2015_t1",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2015,
+    "grade": 12,
+    "topic": "thermo",
+    "difficulty": 4,
+    "statement_en": "Particles from the Sun1\n(Total Marks: 10)\nPhotons from the surface of the Sun and neutrinos from its core can tell us about solar\ntemperatures and also confirm that the Sun shines because of nuclear reactions.\nThroughout this problem, take the mass of the Sun to be M⊙= 2.00 × 1030 kg, its\nradius, R⊙= 7.00 × 108 m, its luminosity (radiation energy emitted per unit time),\nL⊙= 3.85 × 1026 W, and the Earth-Sun distance, d⊙= 1.50 × 1011 m.\nNote:\n(i)\n∫\nxeax dx =\n( x\na −1\na2\n)\neax + constant\n(ii)\n∫\nx2eax dx =\n(\nx2\na −2x\na2 + 2\na3\n)\neax + constant\n(iii)\n∫\nx3eax dx =\n(\nx3\na −3x2\na2 + 6x\na3 −6\na4\n)\neax + constant\nA Radiation from the sun :\nA1\nAssume that the Sun radiates like a perfect blackbody. Use this fact to calculate\nthe temperature, Ts, of the solar surface.\n0.3\nThe spectrum of solar radiation can be approximated well by the Wien distribution\nlaw. Accordingly, the solar energy incident on any surface on the Earth per unit time\nper unit frequency interval, u(ν), is given by\nu(ν) = A R2\n⊙\nd2\n⊙\n2πh\nc2 ν3 exp(−hν/kBTs),\nwhere ν is the frequency and A is the area of the surface normal to the direction of\nthe incident radiation.\nNow, consider a solar cell which consists of a thin disc of semiconducting material of\narea, A, placed perpendicular to the direction of the Sun’s rays.\nA2\nUsing the Wien approximation, express the total radiated solar power, Pin, inci-\ndent on the surface of the solar cell, in terms of A, R⊙, d⊙, Ts and the fundamental\nconstants c, h, kB.\n0.3\nA3\nExpress the number of photons, nγ(ν), per unit time per unit frequency interval\nincident on the surface of the solar cell in terms of A, R⊙, d⊙, Ts, ν and the fundamental\nconstants c, h, kB.\n0.2\nThe semiconducting material of the solar cell has a “band gap” of energy, Eg. We\nassume the following model.\nEvery photon of energy E ≥Eg excites an electron\nacross the band gap. This electron contributes an energy, Eg, as the useful output\nenergy, and any extra energy is dissipated as heat (not converted to useful energy).\nA4\nDefine xg = hνg/kBTs where Eg = hνg. Express the useful output power of the\ncell, Pout, in terms of xg, A, R⊙, d⊙, Ts and the fundamental constants c, h, kB.\n1.0\nA5\nExpress the eﬀiciency, η, of this solar cell in terms of xg.\n0.2\nA6\nMake a qualitative sketch of η versus xg. The values at xg = 0 and xg →∞\nshould be clearly shown. What is the slope of η(xg) at xg = 0 and xg →∞?\n1.0\nA7\nLet x0 be the value of xg for which η is maximum. Obtain the cubic equation\nthat gives x0. Estimate the value of x0 within an accuracy of ±0.25. Hence calculate\nη(x0).\n1.0\nA8\nThe band gap of pure silicon is Eg = 1.11 eV. Calculate the eﬀiciency, ηSi, of a\nsilicon solar cell using this value.\n0.2\nA9\nLet us assume that the density of matter is uniform inside the Sun. Find the\n1Amol Dighe (TIFR), Anwesh Mazumdar (HBCSE-TIFR) and Vijay A. Singh (ex-National Co-\nordinator, Science Olympiads) were the principal authors of this problem. The contributions of the\nAcademic Committee, Academic Development Group and the International Board are gratefully ac-\nknowledged.\n\ntotal gravitational potential energy, Ω, of the Sun at present, in terms of G, M⊙and\nR⊙.\n0.3\nIn the late nineteenth century, Kelvin and Helmholtz (KH) proposed a hypothesis to\nexplain how the Sun shines. They postulated that starting as a very large cloud of\nmatter of mass, M⊙, and negligible density, the Sun has been shrinking continuously.\nThe shining of the Sun would then be due to the release of gravitational potential\nenergy through this slow contraction.\nA10\nEstimate the maximum possible time, τKH (in years), for which the Sun could\nhave been shining, according to the KH hypothesis. Assume that the luminosity of the\nSun has been constant throughout this period.\n0.5\nThe τKH calculated above does not match the age of the solar system estimated from\nstudies of meteorites. This shows that the energy source of the Sun cannot be purely\ngravitational.\nB Neutrinos from the Sun :\nIn 1938, Hans Bethe proposed that nuclear fusion of hydrogen into helium in the core\nof the Sun is the source of its energy. The net nuclear reaction is:\n4 1H −→4He + 2e+ + 2νe\nThe “electron neutrinos”, νe, produced in this reaction may be taken to be massless.\nThey escape the Sun and their detection on the Earth confirms the occurrence of\nnuclear reactions inside the Sun. Energy carried away by the neutrinos can be neglected\nin this problem.\nB1\nCalculate the flux density, Φν, of the number of neutrinos arriving at the Earth,\nin units of m−2s−1. The energy released in the above reaction is ∆E = 4.0 × 10−12 J.\nAssume that the energy radiated by the Sun is entirely due to this reaction.\n0.6\nTravelling from the core of the Sun to the Earth, some of the electron neutrinos, νe, are\nconverted to other types of neutrinos, νx. The eﬀiciency of the detector for detecting\nνx is 1/6 of its eﬀiciency for detecting νe. If there is no neutrino conversion, we expect\nto detect an average of N1 neutrinos in a year. However, due to the conversion, an\naverage of N2 neutrinos (νe and νx combined) are actually detected per year.\nB2\nIn terms of N1 and N2, calculate what fraction, f, of νe is converted to νx.\n0.4\nIn order to detect neutrinos, large detectors filled with water are constructed. Although\nthe interactions of neutrinos with matter are very rare, occasionally they knock out\nelectrons from water molecules in the detector. These energetic electrons move through\nwater at high speeds, emitting electromagnetic radiation in the process. As long as the\nspeed of such an electron is greater than the speed of light in water (refractive index,\nn), this radiation, called Cherenkov radiation, is emitted in the shape of a cone.\nB3\nAssume that an electron knocked out by a neutrino loses energy at a constant\nrate of α per unit time, while it travels through water. If this electron emits Cherenkov\nradiation for a time, ∆t, determine the energy imparted to this electron (Eimparted) by\nthe neutrino, in terms of α, ∆t, n, me and c. (Assume the electron to be at rest before\nits interaction with the neutrino.)\n2.0\nThe fusion of H into He inside the Sun takes place in several steps. Nucleus of 7Be\n(rest mass, mBe) is produced in one of these intermediate steps. Subsequently, it can\nabsorb an electron, producing a 7Li nucleus (rest mass, mLi < mBe) and emitting a νe.\nThe corresponding nuclear reaction is:\n7Be + e−−→7Li + νe\nWhen a Be nucleus (mBe = 11.65 × 10−27 kg) is at rest and absorbs an electron also\nat rest, the emitted neutrino has energy Eν = 1.44 × 10−13 J. However, the Be nuclei\nare in random thermal motion due to the temperature Tc at the core of the Sun, and\n\nact as moving neutrino sources. As a result, the energy of emitted neutrinos fluctuates\nwith a root mean square (rms) value ∆Erms.\nB4\nIf ∆Erms = 5.54 × 10−17 J, calculate the rms speed of the Be nuclei, VBe, and\nhence estimate Tc.\n(Hint: ∆Erms depends on the rms value of the component of\nvelocity along the line of sight).\n2.0",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2015_Q1_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "A1",
+        "question": "Calculate the temperature of the solar surface",
+        "answer_value": 5760,
+        "answer_unit": "K",
+        "quote": "= 5.76 × 103 K"
+      },
+      {
+        "part": "A7 (x0)",
+        "question": "Estimate the value of xg for maximum efficiency",
+        "answer_value": 2.27,
+        "answer_unit": "",
+        "quote": "The approximate value of xg where η is maximum is x0 = 2.27."
+      },
+      {
+        "part": "A7 (\\u03b7(x0))",
+        "question": "Calculate the efficiency at x0",
+        "answer_value": 0.457,
+        "answer_unit": "",
+        "quote": "η(2.27) = 0.457"
+      },
+      {
+        "part": "A8",
+        "question": "Calculate the efficiency of a silicon solar cell",
+        "answer_value": 0.457,
+        "answer_unit": "",
+        "quote": "g + 2xg + 2)e−xg = 0.457"
+      },
+      {
+        "part": "A10",
+        "question": "Estimate the maximum time Sun could shine by KH hypothesis",
+        "answer_value": 18800000.0,
+        "answer_unit": "year",
+        "quote": "= 1.88 × 107 years"
+      },
+      {
+        "part": "B1",
+        "question": "Calculate neutrino flux density at Earth",
+        "answer_value": 680000000000000.0,
+        "answer_unit": "m^-2 s^-1",
+        "quote": "4π × (1.50 × 1011)2 × 4.0 × 10−12 × 2 = 6.8 × 1014 m−2 s−1."
+      },
+      {
+        "part": "B4 (V_{Be})",
+        "question": "Calculate rms speed of Be nuclei",
+        "answer_value": 201000.0,
+        "answer_unit": "m/s",
+        "quote": "3 × 3.85 × 10−4 × 3.00 × 108 m s−1 = 2.01 × 105 m s−1."
+      },
+      {
+        "part": "B4 (T_c)",
+        "question": "Estimate the core temperature of the Sun",
+        "answer_value": 11300000.0,
+        "answer_unit": "K",
+        "quote": "Tc = 1.13 × 107 K"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2015_t2",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2015,
+    "grade": 12,
+    "topic": "modern",
+    "difficulty": 4,
+    "statement_en": "The Extremum Principle1\n(Total Marks: 10)\nA The Extremum Principle in Mechanics\nConsider a horizontal frictionless x −y plane shown in Fig. 1. It is divided into two\nregions, I and II, by a line AB satisfying the equation x = x1. The potential energy\nof a point particle of mass m in region I is V = 0 while it is V = V0 in region II. The\nparticle is sent from the origin O with speed v1 along a line making an angle θ1 with\nthe x-axis. It reaches point P in region II traveling with speed v2 along a line that\nmakes an angle θ2 with the x-axis. Ignore gravity and relativistic effects in this entire\ntask T-2 (all parts).\nFigure 1\nA1\nObtain an expression for v2 in terms of m, v1 and V0.\n0.2\nA2\nExpress v2 in terms of v1, θ1 and θ2.\n0.3\nWe define a quantity called action A = m\n∫\nv(s) ds, where ds is the infinitesimal length\nalong the trajectory of a particle of mass m moving with speed v(s). The integral is\ntaken over the path. As an example, for a particle moving with constant speed v on\na circular path of radius R, the action A for one revolution will be 2πmRv. For a\nparticle with constant energy E, it can be shown that of all the possible trajectories\nbetween two fixed points, the actual trajectory is the one on which A defined above is\nan extremum (minimum or maximum). Historically this is known as the Principle of\nLeast Action (PLA).\nA3\nPLA implies that the trajectory of a particle moving between two fixed points in\na region of constant potential will be a straight line. Let the two fixed points O and\nP in Fig. 1 have coordinates (0, 0) and (x0, y0) respectively and the boundary point\nwhere the particle transits from region I to region II have coordinates (x1, α). Note\nthat x1 is fixed and the action depends on the coordinate α only. State the expression\nfor the action A(α). Use PLA to obtain the relationship between v1/v2 and these\ncoordinates.\n1.0\nB The Extremum Principle in Optics\nA light ray travels from medium I to medium II with refractive indices n1 and n2\nrespectively. The two media are separated by a line parallel to the x-axis. The light\nray makes an angle i1 with the y-axis in medium I and i2 in medium II (see Fig. 2).\nTo obtain the trajectory of the ray, we make use of another extremum (minimum or\nmaximum) principle known as Fermat’s principle of least time.\n1Manoj Harbola (IIT-Kanpur) and Vijay A. Singh (ex-National Coordinator, Science Olympiads)\nwere the principal authors of this problem. The contributions of the Academic Committee, Academic\nDevelopment Group and the International Board are gratefully acknowledged.\n\nFigure 2\nB1\nThe principle states that between two fixed points, a light ray moves along a\npath such that time taken between the two points is an extremum. Derive the relation\nbetween sin i1 and sin i2 on the basis of Fermat’s principle.\n0.5\nShown in Fig. 3 is a schematic sketch of the path of a laser beam incident horizontally\non a solution of sugar in which the concentration of sugar decreases with height. As a\nconsequence, the refractive index of the solution also decreases with height.\nFigure 3: Tank of Sugar Solution\nB2\nAssume that the refractive index n(y) depends only on y.\nUse the equation\nobtained in B1 to obtain the expression for the slope dy/dx of the beam’s path in\nterms of refractive index n0 at y = 0 and n(y).\n1.5\nB3\nThe laser beam is directed horizontally from the origin (0, 0) into the sugar solu-\ntion at a height y0 from the bottom of the tank as shown in figure 3. Take n(y) = n0−ky\nwhere n0 and k are positive constants. Obtain an expression for x in terms of y and\nrelated quantities for the actual trajectory of the laser beam.\n1.2\nYou may use:\n∫\nsec θ dθ = ln(sec θ + tan θ) + constant,\nwhere sec θ = 1/ cos θ\nor\n∫\ndx\n√\nx2 −1\n= ln\n(\nx +\n√\nx2 −1\n)\n+ constant\nB4\nObtain the value of x0, the point where the beam meets the bottom of the tank.\nTake y0 = 10.0 cm, n0 = 1.50, k = 0.050 cm−1 (1 cm = 10−2 m).\n0.8\nC The Extremum Principle and the Wave Nature of Matter\nWe now explore the connection between the PLA and the wave nature of a moving\nparticle. For this we assume that a particle moving from O to P can take all possible\ntrajectories and we will seek a trajectory that depends on the constructive interference\nof de Broglie waves.\nC1\nAs the particle moves along its trajectory by an infinitesimal distance ∆s, relate\nthe change ∆φ in the phase of its de Broglie wave to the change ∆A in the action and\nthe Planck constant.\n0.6\nC2\nRecall the problem from part A where the particle traverses from O to P (see Fig.\n4). Let an opaque partition be placed at the boundary AB between the two regions.\nThere is a small opening CD of width d in AB such that d ≪(x0 −x1) and d ≪x1.\nConsider two extreme paths OCP and ODP such that OCP lies on the classical tra-\njectory discussed in part A. Obtain the phase difference ∆φCD between the two paths\nto first order.\n1.2\n\nFigure 4\nD Matter Wave Interference\nConsider an electron gun at O which directs a collimated beam of electrons to a narrow\nslit at F in the opaque partition A1B1 at x = x1 such that OFP is a straight line. P is\na point on the screen at x = x0 (see Fig. 5). The speed in I is v1 = 2.0000 × 107 m s−1\nand θ = 10.0000◦. The potential in II is such that speed v2 = 1.9900 × 107 m s−1. The\ndistance x0 −x1 is 250.00 mm (1 mm = 10−3 m). Ignore electron-electron interaction.\nFigure 5\nD1\nIf the electrons at O have been accelerated from rest, calculate the accelerating\npotential U1.\n0.3\nD2\nAnother identical slit G is made in the partition A1B1 at a distance of 215.00 nm\n(1 nm = 10−9 m) below slit F (Fig. 5). If the phase difference between de Broglie\nwaves arriving at P through the slits F and G is 2πβ, calculate β.\n0.8\nD3\nWhat is the smallest distance ∆y from P at which null (zero) electron detection\nmaybe expected on the screen? [Note: you may find the approximation sin(θ + ∆θ) ≈\nsin θ + ∆θ cos θ useful]\n1.2\nD4\nThe beam has a square cross section of 500 nm × 500 nm and the setup is 2 m\nlong. What should be the minimum flux density Imin (number of electrons per unit\nnormal area per unit time) if, on an average, there is at least one electron in the setup\nat a given time?\n0.4",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2015_Q2_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "B4",
+        "question": "value of x0 where beam meets bottom of tank",
+        "answer_value": 24.0,
+        "answer_unit": "cm",
+        "quote": "= 24.0 cm"
+      },
+      {
+        "part": "D1",
+        "question": "accelerating potential U1",
+        "answer_value": 1139,
+        "answer_unit": "V",
+        "quote": "U1 = 1.139 × 103 V"
+      },
+      {
+        "part": "D2",
+        "question": "value of β from phase difference",
+        "answer_value": 5.13,
+        "answer_unit": "",
+        "quote": "β = 5.13"
+      },
+      {
+        "part": "D3",
+        "question": "smallest distance ∆y for null electron detection",
+        "answer_value": -16.2,
+        "answer_unit": "µm",
+        "quote": "= −16.2µ m"
+      }
+    ]
+  },
+  {
+    "id": "ipho-2015_t3",
+    "olympiad": "IPhO",
+    "level": "international",
+    "year": 2015,
+    "grade": 12,
+    "topic": "modern",
+    "difficulty": 4,
+    "statement_en": "The Design of a Nuclear Reactor1\n(Total Marks: 10)\nUranium occurs in nature as UO2 with only 0.720% of the uranium atoms being 235U.\nNeutron induced fission occurs readily in 235U with the emission of 2-3 fission neutrons\nhaving high kinetic energy. This fission probability will increase if the neutrons in-\nducing fission have low kinetic energy. So by reducing the kinetic energy of the fission\nneutrons, one can induce a chain of fissions in other 235U nuclei. This forms the basis\nof the power generating nuclear reactor (NR).\nA typical NR consists of a cylindrical tank of height H and radius R filled with a\nmaterial called moderator.\nCylindrical tubes, called fuel channels, each containing\na cluster of cylindrical fuel pins of natural UO2 in solid form of height H, are kept\naxially in a square array. Fission neutrons, coming outward from a fuel channel, collide\nwith the moderator, losing energy and reach the surrounding fuel channels with low\nenough energy to cause fission (Figs I-III). Heat generated from fission in the pin is\ntransmitted to a coolant fluid flowing along its length. In the current problem we shall\nstudy some of the physics behind the (A) Fuel Pin, (B) Moderator and (C) NR of\ncylindrical geometry.\nSchematic sketch of the Nuclear Reactor (NR)\nFig-I: Enlarged view of a fuel channel (1-Fuel Pins)\nFig-II: A view of the NR (2-Fuel Channels)\nFig-III: Top view of NR (3-Square Arrangement of Fuel Channels and 4-Typical Neutron\nPaths).\nOnly components relevant to the problem are shown (e.g. control rods and coolant are\nnot shown).\nA Fuel Pin\nData for UO2\n1. Molecular weight Mw = 0.270 kg mol−1\n2. Density ρ = 1.060 × 104 kg\n3. Melting point Tm = 3.138 × 103 K\n4. Thermal conductivity λ =\nA1\nConsider the following fission reaction of a stationary 235U after it absorbs a\nneutron of negligible kinetic energy.\n235U + 1n −→94Zr + 140Ce + 2 1n + ∆E\n1Joseph Amal Nathan (BARC) and Vijay A. Singh (ex-National Coordinator, Science Olympiads)\nwere the principal authors of this problem. The contributions of the Academic Committee, Academic\nDevelopment Group and the International Board are gratefully acknowledged.\n\nEstimate ∆E (in MeV) the total fission energy released.\nThe nuclear masses are:\nm(235U) = 235.044 u; m(94Zr) = 93.9063 u; m(140Ce) = 139.905 u; m(1n) = 1.00867\nu and 1 u = 931.502 MeV c−2. Ignore charge imbalance.\n0.8\nA2\nEstimate N the number of 235U atoms per unit volume in natural UO2.\n0.5\nA3\nAssume that the neutron flux density, φ = 2.000 × 1018 m−2 s−1 on the fuel\nis uniform. The fission cross-section (effective area of the target nucleus) of a 235U\nnucleus is σf = 5.400 × 10−26 m2.\nIf 80.00% of the fission energy is available as\nheat, estimate Q (in W m−3), the rate of heat production in the pin per unit volume.\n1 MeV = 1.602 × 10−13 J\n1.2\nA4\nThe steady-state temperature difference between the center (Tc) and the surface\n(Ts) of the pin can be expressed as Tc −Ts = k F(Q, a, λ), where k = 1/4 is a di-\nmensionless constant and a is the radius of the pin. Obtain F(Q, a, λ) by dimensional\nanalysis. Note that λ is the thermal conductivity of UO2.\n0.5\nA5\nThe desired temperature of the coolant is 5.770 × 102 K. Estimate the upper\nlimit au on the radius a of the pin.\n1.0\nB The Moderator\nConsider the two dimensional elastic collision between a neutron of mass 1 u and a\nmoderator atom of mass A u. Before collision all the moderator atoms are considered\nat rest in the laboratory frame (LF). Let −→v b and −→v a be the velocities of the neutron\nbefore and after collision respectively in the LF. Let −→v m be the velocity of the center\nof mass (CM) frame relative to LF and θ be the neutron scattering angle in the CM\nframe. All the particles involved in collisions are moving at nonrelativistic speeds.\nB1\nThe collision in LF is shown schematically, where θL is the scattering angle (Fig-\nIV). Sketch the collision schematically in CM frame. Label the particle velocities for\n1, 2 and 3 in terms of −→v b, −→v a and −→v m. Indicate the scattering angle θ.\n1.0\nCollision in the Laboratory Frame\n1-Neutron before collision\n2-Neutron after collision\n3-Moderator Atom before collision\n4-Moderator Atom after collision\nB2\nObtain v and V , the speeds of the neutron and moderator atom in the CM frame\nafter collision, in terms of A and vb.\n1.0\nB3\nDerive an expression for G(α, θ) = Ea/Eb, where Eb and Ea are the kinetic\nenergies of the neutron, in the LF, before and after the collision respectively and\nα ≡[(A −1)/(A + 1)]2.\n1.0\nB4\nAssume that the above expression holds for D2O molecule. Calculate the maxi-\nmum possible fractional energy loss fl ≡Eb −Ea\nEb\nof the neutron for the D2O (20 u)\nmoderator.\n0.5\nC The Nuclear Reactor\nTo operate the NR at any constant neutron flux ψ (steady state), the leakage of\nneutrons has to be compensated by an excess production of neutrons in the reactor.\n\nFor a reactor in cylindrical geometry the leakage rate is k1[(2.405/R)2+(π/H)2] ψ and\nthe excess production rate is k2 ψ. The constants k1 and k2 depend on the material\nproperties of the NR.\nC1\nConsider a NR with k1 = 1.021 × 10−2 m and k2 = 8.787 × 10−3 m−1. Noting\nthat for a fixed volume the leakage rate is to be minimized for eﬀicient fuel utilization,\nobtain the dimensions of the NR in the steady state.\n1.5\nC2\nThe fuel channels are in a square arrangement (Fig-III) with the nearest neigh-\nbour distance 0.286 m.\nThe effective radius of a fuel channel (if it were solid) is\n3.617 × 10−2 m. Estimate the number of fuel channels Fn in the reactor and the mass\nM of UO2 required to operate the NR in steady state.\n1.0",
+    "statement_hy": "",
+    "hints": [],
+    "source_url": "https://olimpicos.net/files/ipho/IPhO_2015_Q3_tex.pdf",
+    "verified": true,
+    "parts": [
+      {
+        "part": "A1",
+        "question": "Estimate total fission energy released",
+        "answer_value": 208.684,
+        "answer_unit": "MeV",
+        "quote": "Solution: ∆E = 208.684 MeV"
+      },
+      {
+        "part": "A2",
+        "question": "Estimate number of 235U atoms per unit volume",
+        "answer_value": 1.702e+26,
+        "answer_unit": "1/m^3",
+        "quote": "Solution: N = 1.702 × 1026 m−3"
+      },
+      {
+        "part": "A3",
+        "question": "Estimate rate of heat production per unit volume",
+        "answer_value": 491700000.0,
+        "answer_unit": "W/m^3",
+        "quote": "Solution: Q = 4.917 × 108 W/m3"
+      },
+      {
+        "part": "A5",
+        "question": "Estimate upper limit on radius of the pin",
+        "answer_value": 0.008267,
+        "answer_unit": "m",
+        "quote": "Solution: au = 8.267 × 10−3 m."
+      },
+      {
+        "part": "B4",
+        "question": "Calculate maximum fractional energy loss of neutron",
+        "answer_value": 0.181,
+        "answer_unit": "",
+        "quote": "Solution: fl = 0.181"
+      },
+      {
+        "part": "C1 (R)",
+        "question": "Obtain radius of the nuclear reactor",
+        "answer_value": 3.175,
+        "answer_unit": "m",
+        "quote": "Solution: R = 3.175 m, H = 5.866 m."
+      },
+      {
+        "part": "C1 (H)",
+        "question": "Obtain height of the nuclear reactor",
+        "answer_value": 5.866,
+        "answer_unit": "m",
+        "quote": "Solution: R = 3.175 m, H = 5.866 m."
+      },
+      {
+        "part": "C2 (Fn)",
+        "question": "Estimate number of fuel channels in the reactor",
+        "answer_value": 387,
+        "answer_unit": "",
+        "quote": "Solution: Fn = 387 and M = 9.892 × 104 kg."
+      },
+      {
+        "part": "C2 (M)",
+        "question": "Estimate mass of UO2 required to operate the reactor",
+        "answer_value": 98920.0,
+        "answer_unit": "kg",
+        "quote": "Solution: Fn = 387 and M = 9.892 × 104 kg."
+      }
+    ]
+  }
+]
